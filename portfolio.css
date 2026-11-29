@@ -3646,3 +3646,53 @@ html[dir="rtl"] .cinema-eyebrow,html[dir="rtl"] .eyebrow,html[dir="rtl"] .kicker
   }
 }
 /* END CASE PLATE CANVAS COLOR V2 */
+
+
+/* CASE PLATE SPACING TUNE V3 */
+/* Tighten vertical rhythm and reduce desktop plate size so each slide reads
+   comfortably within a single viewport section. */
+.world-plates-container{
+  gap:clamp(28px,3vw,46px);
+}
+.world-plate-card + .world-plate-card{
+  padding-top:0;
+}
+.world-plate-card + .world-plate-card::before{
+  margin:0 auto clamp(20px,2.2vw,32px);
+}
+.plate-card-header,
+.plate-image-stage,
+.plate-caption-box{
+  width:min(84vw,1380px);
+}
+.plate-image-stage{
+  aspect-ratio:16 / 9;
+}
+@media(max-width:1200px){
+  .plate-card-header,
+  .plate-image-stage,
+  .plate-caption-box{
+    width:min(88vw,1200px);
+  }
+}
+@media(max-width:980px){
+  .world-plates-container{gap:34px;}
+  .world-plate-card + .world-plate-card::before{
+    margin-bottom:22px;
+  }
+  .plate-card-header,
+  .plate-image-stage,
+  .plate-caption-box{
+    width:calc(100% - 40px);
+  }
+}
+@media(max-width:640px){
+  .world-plates-container{gap:30px;}
+  .world-plate-card + .world-plate-card::before{
+    margin-bottom:18px;
+  }
+  .plate-image-stage{
+    width:100%;
+  }
+}
+/* END CASE PLATE SPACING TUNE V3 */
