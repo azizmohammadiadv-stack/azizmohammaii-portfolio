@@ -3916,3 +3916,84 @@ html[dir="rtl"] .cinema-eyebrow,html[dir="rtl"] .eyebrow,html[dir="rtl"] .kicker
   }
 }
 /* END HEADER + HERO CTA REFINEMENT V8 */
+
+
+/* LEADERSHIP SCALE + SECTION RHYTHM V9 */
+/* Make the 5 leadership pillars read as stronger architectural modules. */
+.leadership-grid{
+  border-top:1px solid var(--line-strong) !important;
+  border-bottom:1px solid var(--line-strong) !important;
+}
+.leadership-card{
+  padding:30px 24px !important;
+  min-height:255px !important;
+  border-inline-end:1px solid var(--line-strong) !important;
+}
+.leadership-card>span{
+  font-size:11px !important;
+}
+.leadership-card h3{
+  font-size:21px !important;
+  line-height:1.28 !important;
+  margin-top:10px !important;
+}
+.leadership-card p{
+  font-size:15px !important;
+  line-height:1.8 !important;
+}
+@media(max-width:1100px){
+  .leadership-card{
+    border-bottom:1px solid var(--line-strong) !important;
+  }
+}
+@media(max-width:700px){
+  .leadership-card{
+    min-height:auto !important;
+    padding:24px 20px !important;
+  }
+  .leadership-card h3{
+    font-size:19px !important;
+  }
+  .leadership-card p{
+    font-size:14.5px !important;
+  }
+}
+
+/* Tighten vertical rhythm between major homepage sections. */
+.marketing-leadership-section,
+.work-modes-section,
+.marketing-track-section,
+.pov-section,
+.cases-section,
+.formation-section,
+.learning-section,
+.contact-section{
+  padding-top:clamp(52px,5.5vw,78px) !important;
+  padding-bottom:clamp(52px,5.5vw,78px) !important;
+}
+.marketing-section-head,
+.pov-header,
+.cases-header,
+.formation-header{
+  margin-bottom:30px !important;
+}
+@media(max-width:700px){
+  .marketing-leadership-section,
+  .work-modes-section,
+  .marketing-track-section,
+  .pov-section,
+  .cases-section,
+  .formation-section,
+  .learning-section,
+  .contact-section{
+    padding-top:46px !important;
+    padding-bottom:46px !important;
+  }
+  .marketing-section-head,
+  .pov-header,
+  .cases-header,
+  .formation-header{
+    margin-bottom:24px !important;
+  }
+}
+/* END LEADERSHIP SCALE + SECTION RHYTHM V9 */
