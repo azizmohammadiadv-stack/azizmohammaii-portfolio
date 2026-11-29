@@ -4364,3 +4364,27 @@ html[dir="rtl"] .cinema-eyebrow,html[dir="rtl"] .eyebrow,html[dir="rtl"] .kicker
   transform:none !important;
 }
 /* END HORSE RIGHT-EDGE CLIP FINAL V16 */
+
+
+/* EXTENDED POSTERS CLEAN FIT V17 */
+.poster-wrap-horse,
+.poster-wrap-khosrow{
+  aspect-ratio:2 / 3 !important;
+  height:auto !important;
+  overflow:hidden !important;
+  background:#0d0d0d !important;
+}
+.cinema-poster-wrap img.poster-horse,
+.cinema-poster-wrap img.poster-khosrow,
+.cinema-poster-card:hover .cinema-poster-wrap img.poster-horse,
+.cinema-poster-card:hover .cinema-poster-wrap img.poster-khosrow{
+  width:100% !important;
+  height:100% !important;
+  max-width:100% !important;
+  object-fit:cover !important;
+  object-position:center center !important;
+  transform:none !important;
+  clip-path:none !important;
+  margin:0 !important;
+}
+/* END EXTENDED POSTERS CLEAN FIT V17 */
