@@ -3696,3 +3696,26 @@ html[dir="rtl"] .cinema-eyebrow,html[dir="rtl"] .eyebrow,html[dir="rtl"] .kicker
   }
 }
 /* END CASE PLATE SPACING TUNE V3 */
+
+
+/* CASE CANVAS LOCK V4 */
+/* Lock the internal case-study canvas to the same warm cream as the slide deck. */
+.world-landing-view,
+.world-plates-section,
+.world-plates-section > .container,
+.world-plates-container,
+.world-plate-card,
+.plate-image-stage,
+.plate-image-stage img,
+.plate-caption-box{
+  background:#FBFAF5 !important;
+}
+.world-landing-view{
+  background-color:#FBFAF5 !important;
+}
+/* Keep strategic hero/pillars visually distinct while the plate exhibition stays continuous. */
+.world-hero,
+.world-pillars-section{
+  background:#ffffff;
+}
+/* END CASE CANVAS LOCK V4 */
