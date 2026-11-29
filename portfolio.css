@@ -3854,3 +3854,65 @@ html[dir="rtl"] .cinema-eyebrow,html[dir="rtl"] .eyebrow,html[dir="rtl"] .kicker
   background:var(--case-canvas) !important;
 }
 /* END UNIFIED CASE CANVAS V7 */
+
+
+/* HEADER + HERO CTA REFINEMENT V8 */
+.logo-home-link{
+  text-decoration:none;
+  color:inherit;
+  cursor:pointer;
+}
+.logo-home-link:hover .logo-title{
+  color:var(--gold);
+}
+.hero-home-link{
+  display:inline-block;
+  text-decoration:none;
+  color:inherit;
+}
+.hero-home-link:hover{
+  color:var(--gold);
+}
+.hero-actions-refined{
+  align-items:flex-start;
+  gap:14px;
+}
+.hero-utility-links{
+  display:flex;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:8px;
+  padding-top:8px;
+  font-size:12px;
+  color:var(--muted);
+}
+.hero-utility-links a{
+  color:var(--ink);
+  font-weight:600;
+  border-bottom:1px solid transparent;
+  padding-bottom:2px;
+}
+.hero-utility-links a:hover{
+  color:var(--gold);
+  border-bottom-color:var(--gold);
+}
+.hero-utility-links span{
+  color:var(--line-strong);
+}
+@media(max-width:700px){
+  .logo-group{gap:0;}
+  .hero-actions-refined{
+    flex-direction:column !important;
+    align-items:stretch;
+  }
+  .hero-main-cta{
+    width:100%;
+    justify-content:center;
+  }
+  .hero-utility-links{
+    justify-content:center;
+    text-align:center;
+    padding-top:2px;
+  }
+}
+/* END HEADER + HERO CTA REFINEMENT V8 */
