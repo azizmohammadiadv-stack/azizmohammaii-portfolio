@@ -4277,3 +4277,43 @@ html[dir="rtl"] .cinema-eyebrow,html[dir="rtl"] .eyebrow,html[dir="rtl"] .kicker
   transform:scale(1.125) !important;
 }
 /* END POSTER-SPECIFIC CROPS V13 */
+
+
+/* TRUE POSTER FIT V14 */
+/* Horse JPG has a real baked-in white edge. Crop only enough to remove it. */
+.poster-wrap-horse{
+  background:#0d0d0d !important;
+}
+.cinema-poster-wrap img.poster-horse{
+  object-fit:cover !important;
+  object-position:center center !important;
+  transform:scale(1.035) !important;
+}
+.cinema-poster-card:hover .cinema-poster-wrap img.poster-horse{
+  transform:scale(1.05) !important;
+}
+
+/* Khosrow has no white border; its artwork is wider than the generic 2:3 frame.
+   Preserve the complete artwork and title instead of cropping it. */
+.poster-wrap-khosrow{
+  aspect-ratio:auto !important;
+  height:auto !important;
+  background:#0d0d0d !important;
+}
+.cinema-poster-wrap.poster-wrap-khosrow img.poster-khosrow{
+  width:100% !important;
+  height:auto !important;
+  aspect-ratio:auto !important;
+  object-fit:contain !important;
+  object-position:center top !important;
+  transform:none !important;
+  display:block !important;
+}
+.cinema-poster-card:hover .cinema-poster-wrap.poster-wrap-khosrow img.poster-khosrow{
+  transform:none !important;
+}
+/* Keep the Khosrow card aligned with the other poster cards without clipping artwork. */
+.cinema-poster-card:has(.poster-wrap-khosrow){
+  align-self:start;
+}
+/* END TRUE POSTER FIT V14 */
