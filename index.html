@@ -49,10 +49,10 @@
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600;700&amp;family=Vazirmatn:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
-<link href="portfolio.css?v=20261129-9" rel="stylesheet"/>
-<meta name="portfolio-build" content="20261129-9">
+<link href="portfolio.css?v=20261129-10" rel="stylesheet"/>
+<meta name="portfolio-build" content="20261129-10">
 </head>
-<body data-build="20261129-9">
+<body data-build="20261129-10">
 <a class="skip-link" href="#cases">Skip to projects</a>
 <!-- Architectural Laser Scan Curtain Transition -->
 <div aria-hidden="true" class="architectural-curtain" id="architecturalCurtain">
@@ -67,11 +67,10 @@
 <header class="site-header">
 <div class="container header-inner">
 <div class="logo-group">
-<a aria-label="Home" class="site-mark" href="#hero" onclick="return navigateToSection(event, this.getAttribute('href'))">MM.</a>
-<div class="logo-text">
+<a class="logo-text logo-home-link" href="#hero" aria-label="Back to home" onclick="return navigateToSection(event, this.getAttribute('href'))">
 <span class="logo-title">Mohammadmahdi Azizmohammadi</span>
 <span class="logo-subtitle">Marketing &amp; Brand Strategy Director</span>
-</div>
+</a>
 </div>
 <nav aria-label="Main Navigation" class="site-nav" id="siteNav">
 <ul class="nav-links">
@@ -184,16 +183,15 @@
 <a class="dropdown-item" href="#learning" onclick="return navigateToSection(event, this.getAttribute('href'))"><span class="dropdown-item-num">L</span><div class="dropdown-item-copy"><strong>Books &amp; Learning</strong><small>Marketing, brand, literature, screenwriting and directing</small></div></a></div>
 </li>
 <li><a class="nav-link" href="#formation" onclick="return navigateToSection(event, this.getAttribute('href'))">Career Path</a></li>
-<li><a class="nav-link" href="#contact" onclick="return navigateToSection(event, this.getAttribute('href'))">Contact</a></li>
+
 </ul>
 </nav>
 <div class="header-actions">
-<a class="lang-switch advisory-switch" href="https://azizmohammadii.ir/" title="Strategic Advisory">Advisory ↗</a>
 <a class="lang-switch" href="index-fa.html" title="Persian Edition">فا</a>
 <button class="btn-deck-trigger" onclick="openDeck(1)" type="button">
 <span>📖 Creative Deck (66 slides)</span>
 </button>
-<a class="btn-primary" href="#contact" onclick="return navigateToSection(event, this.getAttribute('href'))">Let's Talk</a>
+<a class="btn-primary" href="#contact" onclick="return navigateToSection(event, this.getAttribute('href'))">Contact</a>
 <button aria-label="Menu" class="mobile-menu-btn" id="mobileMenuBtn" type="button">☰</button>
 </div>
 </div>
@@ -210,7 +208,7 @@
 <span>Marketing, Brand &amp; Experience Portfolio</span>
 </div>
 <h1 class="hero-title">
-<span class="hero-title-name">Mohammadmahdi Azizmohammadi</span>
+<a class="hero-title-name hero-home-link" href="#hero" onclick="return navigateToSection(event, this.getAttribute('href'))">Mohammadmahdi Azizmohammadi</a>
 <span class="hero-title-role">Marketing &amp; Brand Strategy Director</span>
 </h1>
 <p class="hero-tagline">Business growth, human insight, brand strategy and customer experience.</p>
@@ -223,10 +221,13 @@
 <span class="spec-item">Customer Experience</span>
 <span class="spec-item">Creative Leadership</span>
 </div>
-<div class="hero-actions">
-<a class="btn-primary" href="#cases">Selected Work →</a>
-<a class="btn-secondary" href="#marketing-track">My Marketing Track</a>
-<a class="btn-secondary cv-download-btn" href="assets/docs/Mohammadmahdi_Azizmohammadi_CV.pdf" download>Download CV PDF ↓</a>
+<div class="hero-actions hero-actions-refined">
+<a class="btn-primary hero-main-cta" href="#cases">Selected Work →</a>
+<div class="hero-utility-links" aria-label="Quick links">
+<a href="#marketing-track">My Marketing Track ↘</a>
+<span aria-hidden="true">·</span>
+<a class="cv-download-link" href="assets/docs/Mohammadmahdi_Azizmohammadi_CV.pdf" download>Download CV PDF ↓</a>
+</div>
 </div>
 </div>
 <!-- Direct Transparent Portrait Artwork: No White Cards, No Frames -->
@@ -881,6 +882,6 @@
 </div>
 <div aria-label="Slide Thumbnails" class="deck-thumbnail-strip" id="deckThumbStrip" role="region"></div>
 </div>
-<script src="portfolio.js?v=20261129-9"></script>
+<script src="portfolio.js?v=20261129-10"></script>
 </body>
 </html>
