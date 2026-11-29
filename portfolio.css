@@ -4211,3 +4211,46 @@ html[dir="rtl"] .cinema-eyebrow,html[dir="rtl"] .eyebrow,html[dir="rtl"] .kicker
   }
 }
 /* END ABOUT COMPACT + CINEMA POSTER UNIFY V11 */
+
+
+/* CINEMA POSTERS EDGE-TO-EDGE V12 */
+/* Make poster artwork fill each cinema card edge-to-edge; remove visible white gutters. */
+.cinema-poster-card{
+  padding:0 !important;
+  gap:0 !important;
+  overflow:hidden !important;
+  background:rgba(255,255,255,.035) !important;
+}
+.cinema-poster-wrap{
+  width:100% !important;
+  aspect-ratio:2 / 3 !important;
+  margin:0 !important;
+  border:0 !important;
+  border-radius:0 !important;
+  overflow:hidden !important;
+  background:#0d0d0d !important;
+}
+.cinema-poster-wrap img{
+  width:100% !important;
+  height:100% !important;
+  object-fit:cover !important;
+  object-position:center center !important;
+  transform:scale(1.055);
+  transform-origin:center center;
+  display:block !important;
+  background:#0d0d0d !important;
+}
+.cinema-poster-card:hover .cinema-poster-wrap img{
+  transform:scale(1.075) !important;
+}
+.cinema-poster-info{
+  padding:14px 14px 16px !important;
+  gap:6px !important;
+  background:transparent !important;
+}
+@media(max-width:600px){
+  .cinema-poster-info{
+    padding:12px 12px 14px !important;
+  }
+}
+/* END CINEMA POSTERS EDGE-TO-EDGE V12 */
