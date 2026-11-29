@@ -4254,3 +4254,26 @@ html[dir="rtl"] .cinema-eyebrow,html[dir="rtl"] .eyebrow,html[dir="rtl"] .kicker
   }
 }
 /* END CINEMA POSTERS EDGE-TO-EDGE V12 */
+
+
+/* POSTER-SPECIFIC CROPS V13 */
+/* Khosrow: preserve the English title at the top; use a much gentler crop. */
+.cinema-poster-wrap img.poster-khosrow{
+  object-fit:cover !important;
+  object-position:center top !important;
+  transform:scale(1.008) !important;
+}
+.cinema-poster-card:hover .cinema-poster-wrap img.poster-khosrow{
+  transform:scale(1.025) !important;
+}
+
+/* Horse: remove the baked-in white side gutter with a slightly stronger horizontal crop. */
+.cinema-poster-wrap img.poster-horse{
+  object-fit:cover !important;
+  object-position:center center !important;
+  transform:scale(1.105) !important;
+}
+.cinema-poster-card:hover .cinema-poster-wrap img.poster-horse{
+  transform:scale(1.125) !important;
+}
+/* END POSTER-SPECIFIC CROPS V13 */
