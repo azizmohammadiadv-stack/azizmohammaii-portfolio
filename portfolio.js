@@ -844,3 +844,32 @@ function setupKeyboardShortcuts() {
     }
   });
 }
+
+/* Compact mobile navigation and progressive disclosure */
+document.addEventListener("DOMContentLoaded",()=>{
+ const main=document.getElementById("mainView");if(!main)return;
+ const rtl=document.documentElement.dir==="rtl",tr=(a,b)=>rtl?a:b;
+ function fold(target,title,open=false,heading=null){
+  if(!target)return;
+  target.id=target.id||"mobile-fold-"+(document.querySelectorAll(".compact-toggle").length+1);
+  target.classList.add("compact-content");target.classList.toggle("compact-closed",!open);
+  const b=document.createElement("button");b.type="button";b.className="compact-toggle";b.textContent=title;b.setAttribute("aria-controls",target.id);b.setAttribute("aria-expanded",String(open));
+  if(heading)heading.classList.add("compact-original-heading");
+  target.before(b);b.addEventListener("click",()=>{const next=b.getAttribute("aria-expanded")!=="true";b.setAttribute("aria-expanded",String(next));target.classList.toggle("compact-closed",!next);});
+ }
+ main.querySelectorAll(".leadership-card").forEach(c=>{const h=c.querySelector("h3"),p=c.querySelector("p");if(h&&p)fold(p,h.textContent,false,h);});
+ main.querySelectorAll(".marketing-track-grid .track-card").forEach((c,i)=>{const h=c.querySelector("h3"),roles=[...c.querySelectorAll(".track-role")];if(!h||!roles.length)return;const g=document.createElement("div");g.className="compact-track-roles";c.append(g);roles.forEach(n=>g.append(n));fold(g,h.textContent,i===2,h);});
+ fold(main.querySelector("#about .note-grid"),tr("این منم…","This is me…"));
+ fold(main.querySelector("#learning .books-grid"),tr("مشاهده کتاب‌ها","View books"));
+ fold(main.querySelector("#learning .learning-grid"),tr("مشاهده دوره‌ها","View courses"));
+ fold(main.querySelector("#formation .formation-grid"),tr("جزئیات مسیر حرفه‌ای","Career details"));
+ fold(main.querySelector(".framework-chain"),tr("مراحل کار","My process"));
+ const grid=main.querySelector(".cases-grid");
+ if(grid){const cards=[...grid.querySelectorAll(".case-card")];cards.slice(5).forEach(c=>c.classList.add("compact-extra-case"));
+ const b=document.createElement("button");b.type="button";b.className="compact-more-cases";grid.after(b);
+ function sync(){const expanded=grid.classList.contains("compact-show-all");b.setAttribute("aria-expanded",String(expanded));b.textContent=expanded?tr("نمایش پروژه‌های اصلی","Show featured projects"):tr("مشاهده همه پروژه‌ها","View all projects");}
+ sync();b.addEventListener("click",()=>{grid.classList.toggle("compact-show-all");sync();});
+ main.querySelectorAll(".filter-btn").forEach(f=>f.addEventListener("click",()=>{grid.classList.toggle("compact-filtered",f.dataset.filter!=="all");b.classList.toggle("compact-filter-hidden",f.dataset.filter!=="all");}));}
+ const menu=document.getElementById("mobileMenuBtn"),nav=document.getElementById("siteNav");
+ if(menu&&nav){menu.setAttribute("aria-controls","siteNav");const sync=()=>menu.setAttribute("aria-expanded",String(nav.classList.contains("mobile-active")));new MutationObserver(sync).observe(nav,{attributes:true,attributeFilter:["class"]});sync();}
+});
