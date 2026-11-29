@@ -3997,3 +3997,139 @@ html[dir="rtl"] .cinema-eyebrow,html[dir="rtl"] .eyebrow,html[dir="rtl"] .kicker
   }
 }
 /* END LEADERSHIP SCALE + SECTION RHYTHM V9 */
+
+
+/* GRID WIDTH + TRACK CARD BALANCE V10 */
+/* Let the strategic grids use more of the screen instead of floating in a narrow center column. */
+.marketing-leadership-section > .container,
+.pov-section > .container,
+.marketing-track-section > .container{
+  max-width:1480px !important;
+  width:94vw !important;
+  padding-left:20px !important;
+  padding-right:20px !important;
+}
+.framework-chain,
+.leadership-grid,
+.marketing-track-grid{
+  width:100% !important;
+}
+
+/* POV / strategic framework: slightly wider cards with stronger edges. */
+.framework-chain{
+  gap:12px !important;
+}
+.framework-card{
+  padding:22px 18px !important;
+  border-color:var(--line-strong) !important;
+}
+.framework-card h3{
+  font-size:18px !important;
+}
+.framework-card p{
+  font-size:13.5px !important;
+  line-height:1.7 !important;
+}
+
+/* Leadership grid: use the available width and keep all five modules balanced. */
+.leadership-grid{
+  grid-template-columns:repeat(5,minmax(0,1fr)) !important;
+}
+.leadership-card{
+  min-height:230px !important;
+  padding:26px 20px !important;
+}
+
+/* Marketing track: compact, equal-height cards; only Leadership scrolls internally. */
+.marketing-track-grid{
+  align-items:start !important;
+  gap:14px !important;
+}
+.track-card{
+  min-height:0 !important;
+  height:292px !important;
+  padding:20px 18px !important;
+  overflow:hidden;
+}
+.track-card h3{
+  margin:8px 0 14px !important;
+  font-size:17px !important;
+}
+.track-role{
+  padding:9px 0 !important;
+}
+.track-role b{
+  font-size:13px !important;
+}
+.track-role span{
+  font-size:11.5px !important;
+}
+
+/* Third track card = Leadership. Keep the card height aligned, scroll its denser content. */
+.marketing-track-grid .track-card:nth-child(3){
+  overflow-y:auto !important;
+  overscroll-behavior:contain;
+  scrollbar-width:thin;
+  scrollbar-color:var(--line-strong) transparent;
+  padding-bottom:18px !important;
+}
+.marketing-track-grid .track-card:nth-child(3)::-webkit-scrollbar{
+  width:6px;
+}
+.marketing-track-grid .track-card:nth-child(3)::-webkit-scrollbar-thumb{
+  background:var(--line-strong);
+  border-radius:10px;
+}
+.marketing-track-grid .track-card:nth-child(3)::-webkit-scrollbar-track{
+  background:transparent;
+}
+
+/* Work modes should also sit wider and avoid excess dead space. */
+.work-modes-section > .container{
+  max-width:1480px !important;
+  width:94vw !important;
+  padding-left:20px !important;
+  padding-right:20px !important;
+}
+.work-modes-grid{
+  margin-top:24px !important;
+}
+.work-mode-card{
+  padding:22px !important;
+}
+
+/* Responsive: keep width improvements, then stack naturally on smaller screens. */
+@media(max-width:1100px){
+  .leadership-grid{
+    grid-template-columns:repeat(2,minmax(0,1fr)) !important;
+  }
+  .marketing-track-grid{
+    grid-template-columns:repeat(2,minmax(0,1fr)) !important;
+  }
+  .track-card{
+    height:300px !important;
+  }
+}
+@media(max-width:700px){
+  .marketing-leadership-section > .container,
+  .pov-section > .container,
+  .marketing-track-section > .container,
+  .work-modes-section > .container{
+    width:100% !important;
+    padding-left:16px !important;
+    padding-right:16px !important;
+  }
+  .framework-chain,
+  .leadership-grid,
+  .marketing-track-grid{
+    grid-template-columns:1fr !important;
+  }
+  .track-card{
+    height:auto !important;
+    overflow:visible !important;
+  }
+  .marketing-track-grid .track-card:nth-child(3){
+    overflow:visible !important;
+  }
+}
+/* END GRID WIDTH + TRACK CARD BALANCE V10 */
