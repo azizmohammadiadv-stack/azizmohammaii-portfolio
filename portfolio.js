@@ -478,17 +478,8 @@ function openWorldLanding(caseKey, skipTransition = false) {
       const card = document.createElement("article");
       card.className = "world-plate-card";
       card.innerHTML = `
-        <div class="plate-card-header">
-          <span class="plate-card-num">${isRtl ? `پلیت ۰${idx + 1} از ۰${data.slides.length}` : `PLATE 0${idx + 1} OF 0${data.slides.length}`}</span>
-          <span>PAGE ${pageStr} // 3840×2160 MASTER</span>
-        </div>
-        <div class="plate-image-stage" onclick="openDeck(${slideNum})" title="${isRtl ? 'مشاهده با بزرگنمایی کامل' : 'Click to zoom in full resolution'}">
+        <div class="plate-image-stage" onclick="openDeck(${slideNum})" title="${isRtl ? 'مشاهده بزرگ‌تر' : 'View larger'}">
           <img src="assets/deck/web/page-${pageStr}.jpg" alt="${captionText}" loading="lazy">
-          <span class="plate-zoom-badge">${isRtl ? '🔍 بزرگنمایی ۴K' : '🔍 4K Zoom'}</span>
-        </div>
-        <div class="plate-caption-box">
-          <div class="plate-caption-title">${isRtl ? 'تحلیل و معماری اثر:' : 'Architectural Rationale:'}</div>
-          <p class="plate-caption-text">${captionText}</p>
         </div>
       `;
       container.appendChild(card);
