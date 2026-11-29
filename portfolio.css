@@ -4317,3 +4317,26 @@ html[dir="rtl"] .cinema-eyebrow,html[dir="rtl"] .eyebrow,html[dir="rtl"] .kicker
   align-self:start;
 }
 /* END TRUE POSTER FIT V14 */
+
+
+/* HORSE POSTER ASYMMETRIC FINAL V15 */
+/* Final fix only for the horse poster: crop the baked-in white gutter asymmetrically. */
+.poster-wrap-horse{
+  overflow:hidden !important;
+  background:#0d0d0d !important;
+}
+.poster-wrap-horse img.poster-horse{
+  width:108% !important;
+  height:108% !important;
+  max-width:none !important;
+  object-fit:cover !important;
+  object-position:center center !important;
+  transform:translateX(-3.2%) translateY(-1%) !important;
+  transform-origin:center center !important;
+  display:block !important;
+  background:#0d0d0d !important;
+}
+.cinema-poster-card:hover .poster-wrap-horse img.poster-horse{
+  transform:translateX(-3.2%) translateY(-1%) scale(1.01) !important;
+}
+/* END HORSE POSTER ASYMMETRIC FINAL V15 */
