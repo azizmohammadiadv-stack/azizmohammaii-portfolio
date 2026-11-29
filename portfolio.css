@@ -3719,3 +3719,66 @@ html[dir="rtl"] .cinema-eyebrow,html[dir="rtl"] .eyebrow,html[dir="rtl"] .kicker
   background:#ffffff;
 }
 /* END CASE CANVAS LOCK V4 */
+
+
+/* SEAMLESS PLATES FINAL V5 */
+/* Final internal case treatment: only the original slide image remains. */
+.world-landing-view,
+.world-plates-section,
+.world-plates-section > .container,
+.world-plates-container,
+.world-plate-card{
+  background:#FBFAF5 !important;
+}
+.world-plates-container{
+  gap:18px !important;
+}
+.world-plate-card{
+  padding:0 !important;
+  margin:0 !important;
+  border:0 !important;
+  box-shadow:none !important;
+}
+.world-plate-card + .world-plate-card::before{
+  display:none !important;
+}
+.plate-card-header,
+.plate-caption-box,
+.plate-caption-title,
+.plate-caption-text,
+.plate-zoom-badge{
+  display:none !important;
+}
+.plate-image-stage{
+  width:min(84vw,1380px) !important;
+  margin:0 auto !important;
+  padding:0 !important;
+  border:0 !important;
+  border-radius:0 !important;
+  box-shadow:none !important;
+  background:#FBFAF5 !important;
+  aspect-ratio:16/9;
+}
+.plate-image-stage img{
+  display:block;
+  width:100% !important;
+  height:100% !important;
+  object-fit:contain !important;
+  object-position:center;
+  border:0 !important;
+  border-radius:0 !important;
+  box-shadow:none !important;
+  background:#FBFAF5 !important;
+}
+@media(max-width:1200px){
+  .plate-image-stage{width:min(88vw,1200px) !important;}
+}
+@media(max-width:980px){
+  .world-plates-container{gap:14px !important;}
+  .plate-image-stage{width:calc(100% - 32px) !important;}
+}
+@media(max-width:640px){
+  .world-plates-container{gap:10px !important;}
+  .plate-image-stage{width:100% !important;}
+}
+/* END SEAMLESS PLATES FINAL V5 */
