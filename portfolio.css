@@ -3782,3 +3782,40 @@ html[dir="rtl"] .cinema-eyebrow,html[dir="rtl"] .eyebrow,html[dir="rtl"] .kicker
   .plate-image-stage{width:100% !important;}
 }
 /* END SEAMLESS PLATES FINAL V5 */
+
+
+/* EXACT SLIDE CANVAS + FOOTER MASK V6 */
+/* Exact deck canvas sampled from the slide artwork. */
+:root{
+  --deck-cream:#F9F8F3;
+}
+.world-landing-view,
+.world-plates-section,
+.world-plates-section > .container,
+.world-plates-container,
+.world-plate-card,
+.plate-image-stage,
+.plate-image-stage img{
+  background:var(--deck-cream) !important;
+  background-color:var(--deck-cream) !important;
+}
+.plate-image-stage{
+  position:relative !important;
+}
+/* The original exported JPGs contain a baked-in footer.
+   Mask only that footer zone so the slide reads as native web content. */
+.plate-image-stage::after{
+  content:"";
+  position:absolute;
+  left:0;
+  right:0;
+  bottom:0;
+  height:8.8%;
+  background:var(--deck-cream);
+  z-index:3;
+  pointer-events:none;
+}
+@media(max-width:640px){
+  .plate-image-stage::after{height:9%;}
+}
+/* END EXACT SLIDE CANVAS + FOOTER MASK V6 */
