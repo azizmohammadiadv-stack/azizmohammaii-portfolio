@@ -4133,3 +4133,81 @@ html[dir="rtl"] .cinema-eyebrow,html[dir="rtl"] .eyebrow,html[dir="rtl"] .kicker
   }
 }
 /* END GRID WIDTH + TRACK CARD BALANCE V10 */
+
+
+/* ABOUT COMPACT + CINEMA POSTER UNIFY V11 */
+/* Compact the personal-note section without shrinking its typography. */
+.personal-note-section.note-monograph{
+  padding-top:clamp(34px,4vw,52px) !important;
+  padding-bottom:clamp(34px,4vw,52px) !important;
+}
+.personal-note-section .note-grid{
+  gap:clamp(24px,3vw,42px) !important;
+  align-items:center !important;
+}
+.personal-note-section .note-copy{
+  gap:12px !important;
+}
+.personal-note-section .note-title{
+  margin-top:4px !important;
+}
+.personal-note-section .note-gold-rule{
+  margin:8px 0 14px !important;
+}
+.personal-note-section .note-passage{
+  margin:0 !important;
+}
+.personal-note-section .note-artwork-area{
+  padding:8px !important;
+}
+.personal-note-section .bic-pen-art{
+  max-width:390px !important;
+}
+
+/* Make all cinema posters visually identical and eliminate white gutters. */
+.cinema-posters-grid{
+  align-items:stretch !important;
+}
+.cinema-poster-card{
+  height:100% !important;
+  padding:12px !important;
+  gap:12px !important;
+}
+.cinema-poster-wrap{
+  width:100% !important;
+  aspect-ratio:2 / 3 !important;
+  background:#0d0d0d !important;
+  border-radius:4px !important;
+  overflow:hidden !important;
+}
+.cinema-poster-wrap img{
+  width:100% !important;
+  height:100% !important;
+  object-fit:cover !important;
+  object-position:center center !important;
+  background:#0d0d0d !important;
+}
+.cinema-poster-info{
+  flex:1;
+  display:flex;
+  flex-direction:column;
+}
+.cinema-work-platform{
+  margin-top:auto;
+}
+@media(max-width:900px){
+  .cinema-poster-wrap{aspect-ratio:2 / 3 !important;}
+}
+@media(max-width:600px){
+  .personal-note-section.note-monograph{
+    padding-top:30px !important;
+    padding-bottom:30px !important;
+  }
+  .personal-note-section .note-grid{
+    gap:18px !important;
+  }
+  .personal-note-section .bic-pen-art{
+    max-width:320px !important;
+  }
+}
+/* END ABOUT COMPACT + CINEMA POSTER UNIFY V11 */
