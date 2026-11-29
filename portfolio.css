@@ -3435,3 +3435,175 @@ html[dir="rtl"] .cinema-eyebrow,html[dir="rtl"] .eyebrow,html[dir="rtl"] .kicker
   .work-modes-grid{grid-template-columns:1fr;}
   .work-mode-card{padding:22px;}
 }
+
+
+/* FULL-WIDTH CASE PLATES V1 */
+/* Internal case pages: each visual plate behaves like a page/exhibition canvas,
+   not like an image trapped inside a website card. Applies to every case. */
+.world-plates-section{
+  padding:clamp(46px,6vw,78px) 0 clamp(64px,8vw,110px);
+  overflow:hidden;
+  background:#fff;
+}
+.world-plates-section > .container{
+  width:100%;
+  max-width:none;
+  padding-inline:0;
+}
+.plates-section-header{
+  width:min(760px,calc(100% - (var(--pad) * 2)));
+  padding-inline:0;
+  margin:0 auto clamp(36px,5vw,62px);
+}
+.world-plates-container{
+  width:100%;
+  display:flex;
+  flex-direction:column;
+  gap:clamp(68px,9vw,132px);
+}
+.world-plate-card{
+  width:100%;
+  margin:0;
+  padding:0;
+  background:transparent;
+  border:0;
+  border-radius:0;
+  box-shadow:none;
+}
+.plate-card-header{
+  width:min(92vw,1600px);
+  margin:0 auto 10px;
+  padding:0 2px 10px;
+  border:0;
+  border-bottom:1px solid var(--line);
+  font-size:10px;
+  line-height:1.4;
+  color:var(--muted);
+}
+.plate-image-stage{
+  width:min(92vw,1600px);
+  margin:0 auto;
+  aspect-ratio:16 / 9;
+  border:0;
+  border-radius:0;
+  background:#fff;
+  box-shadow:none;
+  overflow:hidden;
+}
+.plate-image-stage img{
+  width:100%;
+  height:100%;
+  object-fit:contain;
+  object-position:center;
+  background:#fff;
+}
+@media (hover:hover) and (pointer:fine){
+  .plate-image-stage:hover img{transform:none;}
+  .plate-image-stage:hover .plate-zoom-badge{opacity:1;transform:translateY(0);}
+}
+.plate-caption-box{
+  width:min(92vw,1600px);
+  margin:0 auto;
+  padding:16px 4px 0;
+  background:transparent;
+  border:0!important;
+  border-radius:0;
+  display:grid;
+  grid-template-columns:minmax(150px,.24fr) minmax(0,1fr);
+  gap:18px;
+  align-items:start;
+}
+.plate-caption-title{
+  margin:0;
+  padding-top:1px;
+  font-size:11px!important;
+  line-height:1.5;
+  font-weight:700;
+  color:var(--gold);
+}
+.plate-caption-text{
+  margin:0;
+  max-width:900px;
+  font-size:14px!important;
+  line-height:1.75!important;
+  color:var(--body);
+}
+.plate-zoom-badge{
+  bottom:16px;
+  right:16px;
+  opacity:.84;
+  transform:none;
+  font-size:10px;
+  padding:6px 11px;
+}
+[dir="rtl"] .plate-zoom-badge{
+  right:auto;
+  left:16px;
+}
+
+/* Tablet: keep the plate cinematic, but leave comfortable edge gutters. */
+@media (max-width:980px){
+  .world-plates-container{gap:clamp(56px,8vw,86px);}
+  .plate-card-header,
+  .plate-image-stage,
+  .plate-caption-box{width:calc(100% - 40px);}
+  .plate-caption-box{grid-template-columns:140px minmax(0,1fr);}
+}
+
+/* Mobile: image becomes true edge-to-edge content with a compact analysis strip.
+   No horizontal scrolling, no fixed height, original 16:9 ratio preserved. */
+@media (max-width:640px){
+  .world-plates-section{
+    padding-top:38px;
+    padding-bottom:72px;
+  }
+  .plates-section-header{
+    width:calc(100% - 32px);
+    margin-bottom:32px;
+    text-align:start;
+  }
+  .world-plates-container{gap:58px;}
+  .plate-card-header{
+    width:calc(100% - 24px);
+    margin-bottom:8px;
+    padding-bottom:8px;
+    font-size:9px;
+    gap:10px;
+    white-space:normal;
+  }
+  .plate-card-header > span:last-child{display:none;}
+  .plate-image-stage{
+    width:100%;
+    aspect-ratio:16 / 9;
+  }
+  .plate-image-stage img{
+    width:100%;
+    height:100%;
+    object-fit:contain;
+  }
+  .plate-caption-box{
+    width:calc(100% - 32px);
+    padding-top:14px;
+    grid-template-columns:1fr;
+    gap:5px;
+  }
+  .plate-caption-title{
+    font-size:10.5px!important;
+  }
+  .plate-caption-text{
+    font-size:13.5px!important;
+    line-height:1.8!important;
+  }
+  .plate-zoom-badge{
+    opacity:.9;
+    bottom:10px;
+    right:10px;
+    padding:5px 9px;
+    font-size:9px;
+  }
+  [dir="rtl"] .plate-zoom-badge{
+    right:auto;
+    left:10px;
+  }
+}
+/* END FULL-WIDTH CASE PLATES V1 */
