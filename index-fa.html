@@ -47,10 +47,10 @@
   }
   </script>
 <link href="data:image/svg+xml,&lt;svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'&gt;&lt;rect width='100' height='100' rx='20' fill='%23103d4a'/&gt;&lt;text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' fill='%23f8f7f2' font-family='sans-serif' font-weight='700' font-size='42'&gt;MM&lt;/text&gt;&lt;/svg&gt;" rel="icon"/>
-<link href="portfolio.css?v=20261129-9" rel="stylesheet"/>
-<meta name="portfolio-build" content="20261129-9">
+<link href="portfolio.css?v=20261129-10" rel="stylesheet"/>
+<meta name="portfolio-build" content="20261129-10">
 </head>
-<body data-build="20261129-9">
+<body data-build="20261129-10">
 <a class="skip-link" href="#cases">پرش به پروژه‌ها</a>
 <!-- پرده ترنزیشن معمارانه و اسکن خطی -->
 <div aria-hidden="true" class="architectural-curtain" id="architecturalCurtain">
@@ -65,11 +65,10 @@
 <header class="site-header">
 <div class="container header-inner">
 <div class="logo-group">
-<a aria-label="صفحه اصلی" class="site-mark" href="#hero" onclick="return navigateToSection(event, this.getAttribute('href'))">MM.</a>
-<div class="logo-text">
+<a class="logo-text logo-home-link" href="#hero" aria-label="بازگشت به صفحه اصلی" onclick="return navigateToSection(event, this.getAttribute('href'))">
 <span class="logo-title">محمدمهدی عزیز‌محمدی</span>
 <span class="logo-subtitle">Marketing &amp; Brand Strategy Director</span>
-</div>
+</a>
 </div>
 <nav aria-label="ناوبری اصلی" class="site-nav" id="siteNav">
 <ul class="nav-links">
@@ -182,16 +181,15 @@
 <a class="dropdown-item" href="#learning" onclick="return navigateToSection(event, this.getAttribute('href'))"><span class="dropdown-item-num">L</span><div class="dropdown-item-copy"><strong>کتاب‌ها و یادگیری</strong><small>مارکتینگ، برند، ادبیات، فیلمنامه و کارگردانی</small></div></a></div>
 </li>
 <li><a class="nav-link" href="#formation" onclick="return navigateToSection(event, this.getAttribute('href'))">مسیر حرفه‌ای</a></li>
-<li><a class="nav-link" href="#contact" onclick="return navigateToSection(event, this.getAttribute('href'))">تماس</a></li>
+
 </ul>
 </nav>
 <div class="header-actions">
-<a class="lang-switch advisory-switch" href="https://azizmohammadii.ir/" title="Strategic Advisory">مشاوره ↗</a>
 <a class="lang-switch" href="index.html" title="English Version">EN</a>
 <button class="btn-deck-trigger" onclick="openDeck(1)" type="button">
 <span>📖 دک خلاقیت (۶۶ اسلاید)</span>
 </button>
-<a class="btn-primary" href="#contact" onclick="return navigateToSection(event, this.getAttribute('href'))">گپ بزنیم</a>
+<a class="btn-primary" href="#contact" onclick="return navigateToSection(event, this.getAttribute('href'))">تماس</a>
 <button aria-label="منو" class="mobile-menu-btn" id="mobileMenuBtn" type="button">☰</button>
 </div>
 </div>
@@ -208,7 +206,7 @@
 <span>پورتفولیوی مارکتینگ، برند و تجربه</span>
 </div>
 <h1 class="hero-title">
-<span class="hero-title-name">محمدمهدی عزیز‌محمدی</span>
+<a class="hero-title-name hero-home-link" href="#hero" onclick="return navigateToSection(event, this.getAttribute('href'))">محمدمهدی عزیز‌محمدی</a>
 <span class="hero-title-role">Marketing &amp; Brand Strategy Director</span>
 </h1>
 <p class="hero-tagline">رشد کسب‌وکار، شناخت انسان، استراتژی برند و تجربه مشتری.</p>
@@ -221,10 +219,13 @@
 <span class="spec-item">تجربه مشتری</span>
 <span class="spec-item">رهبری خلاقیت</span>
 </div>
-<div class="hero-actions">
-<a class="btn-primary" href="#cases">پروژه‌های منتخب ←</a>
-<a class="btn-secondary" href="#marketing-track">مسیر مارکتینگ من</a>
-<a class="btn-secondary cv-download-btn" href="assets/docs/Mohammadmahdi_Azizmohammadi_CV.pdf" download>دانلود رزومه PDF ↓</a>
+<div class="hero-actions hero-actions-refined">
+<a class="btn-primary hero-main-cta" href="#cases">پروژه‌های منتخب ←</a>
+<div class="hero-utility-links" aria-label="لینک‌های سریع">
+<a href="#marketing-track">مسیر مارکتینگ من ↘</a>
+<span aria-hidden="true">·</span>
+<a class="cv-download-link" href="assets/docs/Mohammadmahdi_Azizmohammadi_CV.pdf" download>دانلود رزومه PDF ↓</a>
+</div>
 </div>
 </div>
 <!-- تصویر شفاف پرتره مستقیم روی بوم بدون کادر سفید -->
@@ -879,6 +880,6 @@
 </div>
 <div aria-label="تصاویر بندانگشتی اسلایدها" class="deck-thumbnail-strip" id="deckThumbStrip" role="region"></div>
 </div>
-<script src="portfolio.js?v=20261129-9"></script>
+<script src="portfolio.js?v=20261129-10"></script>
 </body>
 </html>
