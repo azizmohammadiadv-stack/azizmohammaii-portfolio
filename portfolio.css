@@ -3819,3 +3819,38 @@ html[dir="rtl"] .cinema-eyebrow,html[dir="rtl"] .eyebrow,html[dir="rtl"] .kicker
   .plate-image-stage::after{height:9%;}
 }
 /* END EXACT SLIDE CANVAS + FOOTER MASK V6 */
+
+
+/* UNIFIED CASE CANVAS V7 */
+/* Use one deliberate warm canvas for both site and exported slide artwork.
+   Darken blending lets the light JPG background inherit the page canvas,
+   while preserving darker text and illustrations. */
+:root{
+  --case-canvas:#F3F0E8;
+}
+.world-landing-view,
+.world-plates-section,
+.world-plates-section > .container,
+.world-plates-container,
+.world-plate-card,
+.plate-image-stage{
+  background:var(--case-canvas) !important;
+  background-color:var(--case-canvas) !important;
+}
+.plate-image-stage{
+  overflow:hidden !important;
+  border:0 !important;
+  outline:0 !important;
+  box-shadow:none !important;
+}
+.plate-image-stage img{
+  background:transparent !important;
+  mix-blend-mode:darken;
+  border:0 !important;
+  outline:0 !important;
+  box-shadow:none !important;
+}
+.plate-image-stage::after{
+  background:var(--case-canvas) !important;
+}
+/* END UNIFIED CASE CANVAS V7 */
