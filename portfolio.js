@@ -346,13 +346,13 @@ const CASES_DATA = {
     slides: [56, 58, 59],
     captions: [
       "Case 10 Plate 01: Selected Works — Cold Blooded, Beretta, The Last Neigh of a Horse, Khosrow Will Die.",
-      "Case 10 Plate 02: Sarhal Puppet Series (Nasim TV, 2017) — Writers' Room Leadership.",
-      "Case 10 Plate 03: Sourikh Comedy Series (Salamat TV, 2019) — Head Writer."
+      "Case 10 Plate 02: Sarhal Puppet Series (Nasim TV) — Writers' Room Leadership.",
+      "Case 10 Plate 03: Sourikh Comedy Series (Salamat TV) — Head Writer."
     ],
     captionsFa: [
       "پلیت ۰۱ / ۳: آثار منتخب داستانی — سریال خون‌سرد، سریال برتا، فیلم سینمایی آخرین شیهه اسبی که... و خسرو می‌میرد.",
-      "پلیت ۰۲ / ۳: سریال عروسکی سرِحال (شبکه نسیم، تابستان ۱۳۹۶) — هدایت اتاق نویسندگان و سرپرست تیم.",
-      "پلیت ۰۳ / ۳: سریال کمدی سوریخ (شبکه سلامت، پاییز ۱۳۹۸) — سرپرست نویسندگان."
+      "پلیت ۰۲ / ۳: سریال عروسکی سرِحال (شبکه نسیم) — هدایت اتاق نویسندگان و سرپرست تیم.",
+      "پلیت ۰۳ / ۳: سریال کمدی سوریخ (شبکه سلامت) — سرپرست نویسندگان."
     ]
   }
 };

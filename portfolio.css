@@ -2365,7 +2365,7 @@ img {
 
 .leon-closing-art {
   width: 100%;
-  max-width: 520px;
+  max-width: 580px;
   height: auto;
   object-fit: contain;
   /* Seamless watercolor sketch from slide 66 blooming onto page */
@@ -2811,7 +2811,7 @@ img {
     grid-row: 1;
   }
   .leon-closing-art {
-    max-width: 260px;
+    max-width: 300px;
   }
   .botanical-stages-grid {
     grid-template-columns: repeat(2, 1fr);
@@ -2832,7 +2832,7 @@ img {
     justify-content: center;
   }
   .leon-closing-art {
-    max-width: 180px;
+    max-width: 210px;
   }
 }
 
@@ -3086,7 +3086,7 @@ img {
 .marketing-section-head{max-width:920px;margin-bottom:42px}
 .marketing-section-head h2{font-size:clamp(30px,3.6vw,52px);line-height:1.08;color:var(--ink);margin:12px 0 16px;font-weight:800;letter-spacing:-.03em}
 .marketing-section-head p{font-size:clamp(15px,1.5vw,19px);line-height:1.85;color:var(--body);max-width:860px}
-.leadership-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.leadership-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .leadership-card{padding:26px 22px;min-height:235px;border-inline-end:1px solid var(--line);display:flex;flex-direction:column;gap:12px}
 .leadership-card:last-child{border-inline-end:0}
 .leadership-card>span,.track-kicker,.book-type{font-size:10px;letter-spacing:.09em;color:var(--gold);font-weight:700;text-transform:uppercase}
@@ -4442,7 +4442,7 @@ html[dir="rtl"] .cinema-eyebrow,html[dir="rtl"] .eyebrow,html[dir="rtl"] .kicker
  #mainView .marketing-section-head p,#mainView .pov-header p,#mainView .formation-header p,#mainView .cases-header p{font-size:14px!important;line-height:1.65!important;}
  #mainView .leadership-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important;border:0!important;align-items:stretch;}
  #mainView .leadership-card{min-height:0!important;padding:16px!important;border:1px solid var(--line)!important;border-top:2px solid var(--gold)!important;border-radius:10px;background:#fff;gap:8px;overflow:hidden;}
- #mainView .leadership-card:last-child{grid-column:1/-1;}
+ #mainView .leadership-card:last-child{grid-column:auto;}
  #mainView .leadership-card>span{display:block!important;font-size:11px;letter-spacing:.06em;}
  #mainView .leadership-card h3{display:block;font-size:16px!important;line-height:1.55!important;margin:0!important;}
  #mainView .compact-original-heading{display:none!important;}
