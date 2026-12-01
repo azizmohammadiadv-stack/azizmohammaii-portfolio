@@ -4010,13 +4010,19 @@ html[dir="rtl"] .cinema-eyebrow,html[dir="rtl"] .eyebrow,html[dir="rtl"] .kicker
   line-height:1.7 !important;
 }
 
-/* Leadership grid: use the available width and keep all five modules balanced. */
+/* Leadership grid: keep all six expertise modules in one desktop row. */
 .leadership-grid{
-  grid-template-columns:repeat(5,minmax(0,1fr)) !important;
+  grid-template-columns:repeat(6,minmax(0,1fr)) !important;
 }
 .leadership-card{
   min-height:230px !important;
   padding:26px 20px !important;
+}
+
+@media(min-width:1101px){
+  .leadership-card{min-height:210px !important;padding:22px 14px !important;gap:10px;}
+  .leadership-card h3{font-size:17px !important;line-height:1.45 !important;overflow-wrap:anywhere;}
+  .leadership-card p{font-size:13px !important;line-height:1.8 !important;}
 }
 
 /* Marketing track: compact, equal-height cards; only Leadership scrolls internally. */
