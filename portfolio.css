@@ -2289,7 +2289,7 @@ img {
   display: grid;
   grid-template-columns: 1.15fr 0.85fr;
   gap: clamp(36px, 6vw, 80px);
-  align-items: center;
+  align-items: start;
 }
 
 .closing-title {
@@ -2393,7 +2393,8 @@ img {
   position: relative;
   display: flex;
   justify-content: center;
-  align-items: center;
+  align-items: flex-start;
+  align-self: start;
 }
 
 .leon-closing-art {
@@ -2837,6 +2838,15 @@ img {
   .closing-monograph .closing-grid {
     grid-template-columns: 1fr;
   }
+  .closing-monograph .closing-grid {
+    gap: 24px;
+  }
+  .closing-artwork-area {
+    grid-row: 1;
+  }
+  .leon-closing-art {
+    max-width: 260px;
+  }
   .botanical-stages-grid {
     grid-template-columns: repeat(2, 1fr);
   }
@@ -2854,6 +2864,9 @@ img {
   }
   .closing-tactile-badges {
     justify-content: center;
+  }
+  .leon-closing-art {
+    max-width: 180px;
   }
 }
 

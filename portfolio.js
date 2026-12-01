@@ -364,7 +364,6 @@ document.addEventListener("DOMContentLoaded", () => {
   initDeckLightbox();
   initWorldLandingNavigation();
   initCategoryFilters();
-  initContactForm();
   initMobileMenu();
   setupKeyboardShortcuts();
   checkInitialUrlHash();
@@ -762,45 +761,6 @@ function initCategoryFilters() {
         }
       });
     });
-  });
-}
-
-/* ==========================================================================
-   6. Contact Inquiry Form
-   ========================================================================== */
-function initContactForm() {
-  const form = document.getElementById("inquiryForm");
-  const status = document.getElementById("formStatus");
-  const isRtl = document.documentElement.getAttribute("dir") === "rtl";
-
-  if (!form) return;
-
-  form.addEventListener("submit", (e) => {
-    e.preventDefault();
-    const name = document.getElementById("formName").value.trim();
-    const contact = document.getElementById("formContact").value.trim();
-    const message = document.getElementById("formMessage").value.trim();
-
-    if (!name || !contact || !message) {
-      if (status) {
-        status.textContent = isRtl ? "چند جای فرم هنوز خالیه؛ کاملش کن و دوباره بفرست." : "Please fill out all fields.";
-        status.style.color = "var(--accent)";
-      }
-      return;
-    }
-
-    const subject = encodeURIComponent(`Portfolio inquiry — ${name}`);
-    const body = encodeURIComponent(
-      `Name / Organization: ${name}\nContact: ${contact}\n\nMessage:\n${message}`
-    );
-    window.location.href = `mailto:m.azizmohammadi@gmail.com?subject=${subject}&body=${body}`;
-
-    if (status) {
-      status.textContent = isRtl
-        ? "ایمیل آماده شد. اگر برنامهٔ ایمیل باز نشد، مستقیم از شماره یا ایمیل پایین صفحه با من تماس بگیر."
-        : "Your email is ready. If your mail app does not open, use the email or phone number below.";
-      status.style.color = "var(--green-sapling)";
-    }
   });
 }
 
