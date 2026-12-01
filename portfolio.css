@@ -898,40 +898,6 @@ img {
   max-width: 520px;
 }
 
-/* Filter Controls */
-.filter-bar {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  flex-wrap: wrap;
-  padding: 16px 0;
-  margin: 18px 0 36px;
-  border-top: 1px solid var(--line);
-  border-bottom: 1px solid var(--line);
-}
-
-.filter-btn {
-  padding: 6px 14px;
-  font-size: 12px;
-  font-weight: 500;
-  color: var(--muted);
-  background: var(--bg);
-  border: 1px solid var(--line);
-  border-radius: 20px;
-  transition: all var(--transition-fast);
-}
-
-.filter-btn:hover {
-  color: var(--ink);
-  border-color: var(--line-strong);
-}
-
-.filter-btn.active {
-  background: var(--ink);
-  color: #fff;
-  border-color: var(--ink);
-}
-
 /* Case Grid */
 .cases-grid {
   display: grid;
@@ -4394,13 +4360,47 @@ html[dir="rtl"] .cinema-eyebrow,html[dir="rtl"] .eyebrow,html[dir="rtl"] .kicker
   width:100% !important;
   height:100% !important;
   max-width:100% !important;
-  object-fit:cover !important;
+  object-fit:contain !important;
   object-position:center center !important;
   transform:none !important;
   clip-path:none !important;
   margin:0 !important;
 }
 /* END EXTENDED POSTERS CLEAN FIT V17 */
+
+/* Expanded backgrounds fill the cards; the original poster artwork protects
+   the real lettering, credits and faces. Clip only the outer paper gutters. */
+.poster-wrap-horse,
+.poster-wrap-khosrow{
+  position:relative;
+  background-size:cover !important;
+  background-position:center !important;
+}
+.poster-wrap-horse{background-image:url('assets/deck/web/poster-horse-expanded-v1.webp') !important;}
+.poster-wrap-khosrow{background-image:url('assets/deck/web/poster-khosrow-expanded-v1.webp') !important;}
+.cinema-poster-wrap.poster-wrap-horse img.poster-horse,
+.cinema-poster-wrap.poster-wrap-khosrow img.poster-khosrow,
+.cinema-poster-card:hover .cinema-poster-wrap.poster-wrap-horse img.poster-horse,
+.cinema-poster-card:hover .cinema-poster-wrap.poster-wrap-khosrow img.poster-khosrow{
+  position:absolute !important;
+  top:50% !important;
+  height:auto !important;
+  max-width:none !important;
+  transform:translateY(-50%) !important;
+  object-fit:contain !important;
+}
+.cinema-poster-wrap.poster-wrap-horse img.poster-horse,
+.cinema-poster-card:hover .cinema-poster-wrap.poster-wrap-horse img.poster-horse{
+  width:119.5652% !important;
+  left:-1.4493% !important;
+  clip-path:inset(1.1765% 15.1515% 1.7647% 1.2121%) !important;
+}
+.cinema-poster-wrap.poster-wrap-khosrow img.poster-khosrow,
+.cinema-poster-card:hover .cinema-poster-wrap.poster-wrap-khosrow img.poster-khosrow{
+  width:113.5972% !important;
+  left:-1.377% !important;
+  clip-path:inset(1.1765% 10.7576% 1.7647% 1.2121%) !important;
+}
 
 /* Editorial and responsive QA v20 */
 .formation-header h2,.learning-section .marketing-section-head h2,.course-section-title{font-size:clamp(22px,2.2vw,30px)!important;line-height:1.4!important;}
@@ -4428,7 +4428,7 @@ html[dir="rtl"] .cinema-eyebrow,html[dir="rtl"] .eyebrow,html[dir="rtl"] .kicker
  .site-header .btn-deck-trigger{display:none!important;}
  #mainView .hero-monograph{padding:20px 0 24px!important;min-height:0!important;}
  #mainView .hero-monograph .hero-grid{display:flex!important;flex-direction:column-reverse;gap:10px!important;align-items:stretch;}
- #mainView .hero-artwork-area{height:clamp(110px,22vh,170px);padding:0;}
+ #mainView .hero-artwork-area{height:clamp(150px,27vh,210px);padding:0;}
  #mainView .hero-portrait-art{width:auto!important;height:100%!important;max-width:100%;object-fit:contain;}
  #mainView .hero-title-name{font-size:27px!important;}
  #mainView .hero-title-role{font-size:19px!important;}
@@ -4440,20 +4440,22 @@ html[dir="rtl"] .cinema-eyebrow,html[dir="rtl"] .eyebrow,html[dir="rtl"] .kicker
  #mainView .marketing-section-head,#mainView .pov-header,#mainView .cases-header,#mainView .formation-header{margin-bottom:14px!important;}
  #mainView .marketing-section-head h2,#mainView .pov-header h2,#mainView .cases-header h2,#mainView .formation-header h2{font-size:22px!important;line-height:1.4!important;}
  #mainView .marketing-section-head p,#mainView .pov-header p,#mainView .formation-header p,#mainView .cases-header p{font-size:14px!important;line-height:1.65!important;}
- #mainView .leadership-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:8px!important;border:0!important;align-items:start;}
- #mainView .leadership-card{min-height:0!important;padding:10px!important;border:1px solid var(--line-strong)!important;border-radius:6px;overflow:hidden;}
+ #mainView .leadership-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important;border:0!important;align-items:stretch;}
+ #mainView .leadership-card{min-height:0!important;padding:16px!important;border:1px solid var(--line)!important;border-top:2px solid var(--gold)!important;border-radius:10px;background:#fff;gap:8px;overflow:hidden;}
  #mainView .leadership-card:last-child{grid-column:1/-1;}
- #mainView .leadership-card>span,#mainView .compact-original-heading{display:none!important;}
+ #mainView .leadership-card>span{display:block!important;font-size:11px;letter-spacing:.06em;}
+ #mainView .leadership-card h3{display:block;font-size:16px!important;line-height:1.55!important;margin:0!important;}
+ #mainView .compact-original-heading{display:none!important;}
  #mainView .compact-toggle,#mainView .compact-more-cases{display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;text-align:start;font-size:14px;font-weight:700;color:var(--ink);min-height:44px;padding:10px 12px;border:1px solid var(--line-strong);border-radius:6px;background:var(--bg);}
  #mainView .compact-toggle::after{content:"+";font-size:18px;flex-shrink:0;}
  #mainView .compact-toggle[aria-expanded="true"]::after{content:"−";}
  #mainView .compact-closed{display:none!important;}
- #mainView .leadership-card .compact-toggle,#mainView .track-card .compact-toggle{border:0;background:none;padding:0;min-height:40px;}
- #mainView .leadership-card p{font-size:13px!important;line-height:1.7!important;margin-top:8px;}
- #mainView .marketing-track-grid{gap:8px!important;}
- #mainView .track-card{height:auto!important;min-height:0!important;padding:10px 14px!important;overflow:visible!important;}
- #mainView .track-kicker{display:none;}
- #mainView .compact-track-roles{margin-top:6px;}
+ #mainView .leadership-card p{font-size:13px!important;line-height:1.8!important;margin:0;}
+ #mainView .marketing-track-grid{gap:14px!important;}
+ #mainView .track-card{height:auto!important;min-height:0!important;padding:18px!important;border:1px solid var(--line);border-inline-start:3px solid var(--gold);border-radius:10px;background:var(--bg);overflow:visible!important;}
+ #mainView .track-kicker{display:block;font-size:10px;line-height:1.5;}
+ #mainView .track-card h3{font-size:18px!important;line-height:1.5!important;margin:6px 0 14px;}
+ #mainView .track-role{padding:10px 0;}
  #mainView .work-modes-grid{gap:10px!important;margin-top:12px!important;}
  #mainView .work-mode-card{padding:14px!important;gap:8px;}
  #mainView .work-mode-card h3{font-size:17px!important;}
@@ -4469,9 +4471,8 @@ html[dir="rtl"] .cinema-eyebrow,html[dir="rtl"] .eyebrow,html[dir="rtl"] .kicker
  #mainView .case-title{font-size:15px!important;line-height:1.4!important;margin:0 0 3px!important;}
  #mainView .case-role{font-size:11px!important;line-height:1.4;overflow-wrap:anywhere;}
  #mainView .case-headline{font-size:12px!important;line-height:1.5!important;margin:3px 0 0!important;}
- #mainView .cases-grid:not(.compact-show-all):not(.compact-filtered) .compact-extra-case{display:none!important;}
+ #mainView .cases-grid:not(.compact-show-all) .compact-extra-case{display:none!important;}
  #mainView .compact-more-cases{margin:12px 0;justify-content:center;}
- #mainView .compact-filter-hidden{display:none!important;}
  #mainView .cinema-showcase-box{padding-block:24px!important;margin-top:20px!important;}
  #mainView .cinema-showcase-header{margin-bottom:14px!important;gap:6px;}
  #mainView .cinema-title{font-size:22px!important;}
@@ -4489,4 +4490,8 @@ html[dir="rtl"] .cinema-eyebrow,html[dir="rtl"] .eyebrow,html[dir="rtl"] .kicker
  .mobile-quick-nav a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;min-height:44px;font-size:11px;color:var(--ink);text-decoration:none;}
  .mobile-quick-nav a span{font-size:20px;line-height:1;}
  body:has(#deckModal.active) .mobile-quick-nav{display:none;}
+}
+
+@media(max-width:379px){
+ #mainView .leadership-grid{grid-template-columns:minmax(0,1fr)!important;}
 }
