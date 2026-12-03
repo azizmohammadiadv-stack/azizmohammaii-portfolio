@@ -4597,3 +4597,40 @@ html[dir="rtl"] .cinema-eyebrow,html[dir="rtl"] .eyebrow,html[dir="rtl"] .kicker
 .case-card-thumb img{object-fit:contain;mix-blend-mode:darken;background:var(--site-canvas);}
 
 .native-site-link{display:block;color:var(--ink);text-decoration:underline;text-underline-offset:4px;margin-block:8px;}
+
+/* Persian editorial pass: shared desktop edges and compact, authored prose. */
+html[lang="fa"] #worldLandingView{--fa-case-gutter:clamp(20px,2.5vw,56px);--fa-case-width:1760px;}
+html[lang="fa"] #worldLandingView .container{width:min(var(--fa-case-width),calc(100% - var(--fa-case-gutter)*2))!important;max-width:none!important;padding-inline:0!important;margin-inline:auto;}
+html[lang="fa"] #worldLandingView .world-hero{padding-block:32px 24px;}
+html[lang="fa"] #worldLandingView .world-pillars-section{padding-block:24px;}
+html[lang="fa"] #worldLandingView .nikan-human-experience{padding-block:28px;}
+html[lang="fa"] #worldLandingView .world-plates-section{padding-block:24px 40px;}
+html[lang="fa"] #worldLandingView .plates-section-header{width:100%;max-width:none;margin:0 0 20px;text-align:start;}
+html[lang="fa"] #worldLandingView .plates-section-header p{font-size:18px;line-height:1.9;max-width:1100px;}
+html[lang="fa"] #worldLandingView .world-plates-container{gap:12px!important;}
+html[lang="fa"] #worldLandingView .native-plate{width:100%;margin:0;}
+html[lang="fa"] .native-plate-layout{gap:clamp(28px,3vw,56px);padding:24px 0;}
+html[lang="fa"] .native-plate-text .native-plate-layout{max-width:none;margin:0;}
+html[lang="fa"] .native-plate-text .native-plate-copy{max-width:1100px;}
+html[lang="fa"] .native-plate-eyebrow{margin-bottom:6px;}
+html[lang="fa"] .native-plate-title{font-size:clamp(27px,2.4vw,36px);line-height:1.45;white-space:normal;margin-bottom:12px;}
+html[lang="fa"] .native-block{font-size:18px;line-height:1.95;white-space:normal;margin-bottom:8px;}
+html[lang="fa"] .native-block-label{font-size:14px;margin:12px 0 4px;}
+html[lang="fa"] .native-block-metric{font-size:clamp(52px,6vw,80px);line-height:1.2;margin-bottom:10px;}
+html[lang="fa"] #worldLandingView .native-plate-open{margin:0 0 12px;padding:5px 0;}
+html[lang="fa"] #worldLandingView .nikan-story-chapter{width:100%;max-width:none;margin:12px 0 0;padding-top:18px;font-size:30px;}
+html[lang="fa"] #worldLandingView .nikan-story-caption{display:none;}
+html[lang="fa"] .deck-slide-content .native-plate{width:100%;}
+html[lang="fa"] .deck-slide-content .native-plate-layout{padding-inline:20px;}
+@media(max-width:700px){
+ html[lang="fa"] #worldLandingView{--fa-case-gutter:16px;}
+ html[lang="fa"] .native-plate-layout{padding-block:20px;gap:20px;}
+ html[lang="fa"] .native-plate-title{font-size:26px;}
+ html[lang="fa"] .native-block{font-size:15px;line-height:1.95;}
+ html[lang="fa"] .native-block-metric{font-size:60px;line-height:1.2;}
+ html[lang="fa"] #worldLandingView .plates-section-header p{font-size:15px;}
+ html[lang="fa"] #worldLandingView .nikan-story-chapter{font-size:24px;}
+ html[lang="fa"] .deck-slide-content .native-plate-layout{padding-inline:12px;}
+}
+
+@media(min-width:701px){html[lang="fa"] .native-plate-media img{max-height:460px;}}

@@ -21,7 +21,7 @@ function createNativePlate(slideNumber, inDialog = false) {
   text.appendChild(eyebrow);
   const heading = document.createElement(inDialog ? "h2" : "h4");
   heading.className = "native-plate-title";
-  heading.textContent = copy.title;
+  heading.textContent = lang === "fa" ? copy.title.replace(/\s*\n\s*/g, " ") : copy.title;
   text.appendChild(heading);
   const body = document.createElement("div");
   body.className = "native-plate-body";
@@ -61,7 +61,7 @@ function createNativePlate(slideNumber, inDialog = false) {
       image.decoding = "async";
       image.alt = asset.label?.[lang] || (lang === "fa" ? `تصویر ${index + 1}؛ ${copy.title}` : `Illustration ${index + 1}: ${copy.title}`);
       figure.appendChild(image);
-      if (asset.label) {
+      if (asset.label?.[lang]) {
         const label = document.createElement("figcaption");
         label.textContent = asset.label[lang];
         figure.appendChild(label);
