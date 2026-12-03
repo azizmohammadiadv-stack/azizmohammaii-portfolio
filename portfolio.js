@@ -28,11 +28,11 @@ const CASES_DATA = {
     challenge: "Khanoumi had opened a large store in Opal Mall. The marketing problem was not simply awareness; it was stopping people in a busy corridor, creating curiosity and moving them physically into the store.",
     challengeFa: "خانومی یک فروشگاه بزرگ در اپال باز کرده بود. مسئله این نبود که افتتاحیه را اعلام کنیم؛ مسئله این بود که وسط شلوغی پاساژ کسی را متوقف کنیم، کنجکاوش کنیم و کاری کنیم خودش بخواهد وارد فروشگاه شود.",
     role: "Creative Director · Retail Activation Strategy · Concept · Character · Interaction Journey",
-    roleFa: "Creative Director · استراتژی فعال‌سازی · ایده‌پردازی · خلق کاراکتر · طراحی مسیر تعامل · تجربه فروشگاهی",
+    roleFa: "مدیر خلاقیت · استراتژی فعال‌سازی · ایده‌پردازی · خلق کاراکتر · طراحی مسیر تعامل · تجربه فروشگاهی",
     territory: "Nostrazhamous: a playful beauty oracle designed to interrupt routine movement and invite participation.",
     territoryFa: "نوستراژاموس؛ فالگیر بامزه و کمی مرموز دنیای زیبایی که رهگذر را وارد بازی می‌کرد.",
     mechanics: "Passerby → Character → QR → Personalized Beauty Fortune → Store Entry → Wheel → Pink Suitcase.",
-    mechanicsFa: "رهگذر → نوستراژاموس → QR → فال شخصی زیبایی → ورود به فروشگاه → گردونه شانس → چمدان صورتی.",
+    mechanicsFa: "رهگذر → نوستراژاموس → کد کیوآر → فال شخصی زیبایی → ورود به فروشگاه → گردونه شانس → چمدان صورتی.",
     slides: [5, 6, 7, 8],
     captions: [
       "Case 01 Overview: Turning beauty discovery into story, play & retail footfall.",
@@ -59,7 +59,7 @@ const CASES_DATA = {
     challenge: "Buying and selling used cars is full of uncertainty. Hamrah Mechanic needed to make expertise easier to understand and trust — not just provide technical reports.",
     challengeFa: "خرید و فروش خودرو پر از استرس است؛ پول زیادی وسط است و معمولاً یک طرف بیشتر از طرف دیگر می‌داند. همراه مکانیک اگر فقط گزارش فنی می‌داد کافی نبود؛ باید حس یک همراه آشنا و قابل‌اعتماد را می‌ساخت.",
     role: "Creative Department Director & Marketing Supervisor · Content Strategy · Campaigns · CX · Customer Education",
-    roleFa: "Creative Department Director & Marketing Supervisor · استراتژی محتوا · کمپین · CX · آموزش مشتری",
+    roleFa: "مدیر دپارتمان خلاقیت و سرپرست مارکتینگ · استراتژی محتوا · کمپین · تجربهٔ مشتری · آموزش مشتری",
     territory: "A culturally fluent companion that understands both cars and the people who live with them.",
     territoryFa: "همراهی که هم ماشین را می‌شناسد، هم فرهنگش را؛ از خاطرهٔ پیکان تا توضیح ساده و قابل‌فهم کارشناسی.",
     mechanics: "Car Culture Content → Cultural Campaigns → Understandable Inspection Evidence → Journey Design → Participation & Trust.",
@@ -90,13 +90,13 @@ const CASES_DATA = {
     title: "Baman",
     titleFa: "بامَن",
     category: "Product Marketing · Growth · Engagement",
-    categoryFa: "Product Marketing · Growth · Engagement",
+    categoryFa: "بازاریابی محصول · رشد · Engagement",
     headline: "From product communication and emotion to acquisition and engagement.",
-    headlineFa: "از احساس و محصول تا acquisition و engagement.",
+    headlineFa: "از احساس و محصول تا جذب مخاطب و مشارکت.",
     challenge: "Cashback products can easily become a conversation about percentages. Baman needed product communication that connected everyday purchase behavior to emotion and participation.",
     challengeFa: "کش‌بک و پاداش خرید خیلی زود می‌تواند تبدیل شود به عدد و درصد. بامَن به چیزی انسانی‌تر احتیاج داشت؛ حسی که ارتباط محصول، خرید روزمره و مشارکت را به هم وصل کند.",
     role: "Campaign Manager · Product Communication · Campaigns · Acquisition · Engagement",
-    roleFa: "Campaign Manager · ارتباط محصول · کمپین · acquisition · engagement",
+    roleFa: "مدیر کمپین · ارتباط محصول · کمپین · جذب مخاطب · مشارکت",
     territory: "The emotional idea of “being with me” became a bridge between memory, product and participation.",
     territoryFa: "هستهٔ ایده همان «با من بودن» بود؛ یک حس ساده و آشنا که از ترانه و خاطره می‌آمد و به رفتار واقعی وصل می‌شد.",
     mechanics: "Song & Memory → Participation → Receipt Upload → Store Visit → Reward.",
@@ -135,11 +135,11 @@ const CASES_DATA = {
     challenge: "Hospitals are inherently anxious environments. The job was to align brand, communication, patient experience and digital and physical touchpoints so “In Praise of Life” became more than a slogan.",
     challengeFa: "بیمارستان ذاتاً جای پراضطرابی است. مسئله این بود که برند، ارتباطات، تجربه بیمار و نقاط تماس دیجیتال و فیزیکی در یک جهت کار کنند و «در ستایش زندگی» فقط یک شعار نباشد.",
     role: "Marketing & Branding Strategy Director · Brand Transformation · CX · 9 Digital Platforms · Loyalty & Engagement",
-    roleFa: "Marketing & Branding Strategy Director · بازطراحی برند · CX · ۹ پلتفرم دیجیتال · loyalty & engagement",
+    roleFa: "مدیر استراتژی مارکتینگ و برندسازی · بازطراحی برند · تجربهٔ مشتری · ۹ پلتفرم دیجیتال · وفاداری و مشارکت",
     territory: "In Praise of Life: making birth, hope, tenderness and resilience visible inside the healthcare experience.",
     territoryFa: "«در ستایش زندگی»؛ دیدن تولد، امید، مهربانی و دوام آوردن در دل تجربه درمان.",
     mechanics: "Brand Strategy → Verbal Guide → 9 Websites → Patient Experience → Loyalty & Engagement → CSR Programs.",
-    mechanicsFa: "استراتژی برند → کتابچه لحن → ۹ وب‌سایت → تجربه بیمار → برنامه‌های loyalty و engagement → پروژه‌های مسئولیت اجتماعی.",
+    mechanicsFa: "استراتژی برند → کتابچه لحن → ۹ وب‌سایت → تجربه بیمار → برنامه‌های وفاداری و مشارکت → پروژه‌های مسئولیت اجتماعی.",
     slides: [24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36],
     captions: [
       "Case 04 Overview: Healthcare becomes human — rebranding Nikan around 'In Praise of Life'.",
@@ -182,12 +182,12 @@ const CASES_DATA = {
     challenge: "Many insurance sellers saw online platforms as competitors. The marketing challenge was to move the relationship from suspicion toward partnership and professional belonging.",
     challengeFa: "بخشی از نمایندگان بیمه، پلتفرم آنلاین را رقیب خودشان می‌دیدند. مسئله این بود که این رابطه از سوءظن و فاصله به همکاری و حس هم‌تیمی بودن نزدیک شود.",
     role: "Brand & Marketing Communication Supervisor · B2B Marketing · Positioning · Event Strategy · Sales Enablement · Community Building",
-    roleFa: "Brand & Marketing Communication Supervisor · B2B Marketing · جایگاه‌سازی · رویداد · sales enablement · community building",
+    roleFa: "سرپرست برند و ارتباطات بازاریابی · بازاریابی بنگاه‌به‌بنگاه · جایگاه‌سازی · رویداد · توانمندسازی فروش · جامعه‌سازی",
     territory: "Reframing insurance agents as people behind the everyday security of families.",
     territoryFa: "نمایندهٔ بیمه را نه فروشنده، که یکی از آدم‌های پشت آرامش خانواده تعریف کردیم.",
     mechanics: "Ba Hamim Convention → Original Song → Recognition Rituals → Digital Sales Tool → Community & Belonging.",
     mechanicsFa: "همایش «باهمیم» → ترانه اختصاصی → قدردانی و آیین‌ها → ابزار فروش دیجیتال → حس جامعه و تعلق.",
-    slides: [37, 38, 39, 40, 41],
+    slides: [37, 38, 39, 40],
     captions: [
       "Case 05 Overview: Transforming a B2B network into a brotherhood of professional pride.",
       "Strategic Alignment: Positioning Azki Seller not as an overlord, but as a sales amplifier.",
@@ -215,12 +215,12 @@ const CASES_DATA = {
     challenge: "Too much gamification stops at points and badges. The job was to design motivation around curiosity, self-knowledge, competition and social connection.",
     challengeFa: "خیلی از تجربه‌های بازی‌وار به امتیاز و مدال ختم می‌شوند. مسئله برای من طراحی انگیزه‌ای بود که از کنجکاوی، خودشناسی، رقابت یا همدلی واقعی آدم‌ها استفاده کند.",
     role: "Concept Designer · Behavioral Design · Game Mechanics · Engagement · Habit Loops",
-    roleFa: "Concept Designer · Behavioral Design · طراحی مکانیک بازی · engagement · habit loops",
+    roleFa: "طراح کانسپت · طراحی رفتار · طراحی مکانیک بازی · مشارکت · چرخه‌های عادت",
     territory: "Experiences whose motivation comes from the activity itself — not only the reward.",
     territoryFa: "بازی‌هایی که انگیزه‌شان از خود تجربه می‌آید، نه فقط جایزه.",
     mechanics: "Tehran Butterflies · Mirror · Rend · Ham-Ghalb — four concepts built on four different human motivations.",
     mechanicsFa: "پروانه‌های تهران · آینه · رِند · هم‌قلب؛ چهار ایده با چهار نوع انگیزه انسانی.",
-    slides: [42, 43, 44, 45, 46, 47],
+    slides: [41, 42, 43, 44, 45, 46, 47],
     captions: [
       "Case 06 Overview: Concepts transforming passive compliance into active curiosity.",
       "Concept 01: Butterflies of Tehran — Urban micro-quests reconnecting citizens with hidden biodiversity.",
@@ -250,12 +250,12 @@ const CASES_DATA = {
     challenge: "Children do not always need another adult voice telling them what to do. They often need a character that feels closer to their level and can hold fear and curiosity without judgment.",
     challengeFa: "بچه‌ها همیشه به یک بزرگسال نصیحت‌گر نیاز ندارند؛ گاهی به شخصیتی نیاز دارند که هم‌قد خودشان باشد و بدون قضاوت، ترس و کنجکاوی‌شان را بفهمد.",
     role: "Marketing Manager · Product Concept · IP Development · Character Strategy · Story System",
-    roleFa: "Marketing Manager · Product concept · IP development · character strategy · story system",
+    roleFa: "مدیر مارکتینگ · کانسپت محصول · توسعهٔ دارایی فکری · استراتژی شخصیت · نظام روایت",
     territory: "Cloud of Wonders: a soft imaginative world for turning childhood fears and questions into stories.",
     territoryFa: "«ابر شگفتی‌ها»؛ جهانی نرم و خیال‌انگیز برای قصه‌کردن ترس‌ها و سؤال‌های بچه‌ها.",
     mechanics: "Samfi Character → Illustrated Stories → Interactive Prompts → Parent–Child Conversation.",
     mechanicsFa: "کاراکتر سامفی → قصه‌های تصویری → موقعیت‌های تعاملی → گفت‌وگوی والد و کودک.",
-    slides: [48, 49, 50, 51, 52],
+    slides: [48, 49],
     captions: [
       "Case 07 Overview: Crafting an enduring character universe that nurtures children's inner confidence.",
       "Character DNA: Anatomy of Samfi — curious ears, soft proportions, and expressions of vulnerability.",
@@ -283,12 +283,12 @@ const CASES_DATA = {
     challenge: "Culture does not come from policy decks. It grows when people feel seen, heard and connected through everyday behavior.",
     challengeFa: "فرهنگ سازمانی جایی شکل می‌گیرد که آدم‌ها دیده شوند، صدایشان شنیده شود و چند رسم کوچک مشترک داشته باشند.",
     role: "Employee Experience · Employer Brand · Team Ritual Design",
-    roleFa: "Employee Experience · Employer Brand · طراحی آیین‌های تیمی",
+    roleFa: "تجربهٔ کارکنان · برند کارفرمایی · طراحی آیین‌های تیمی",
     territory: "A workplace where people are more than headcount — they can be tired, appreciated and heard.",
     territoryFa: "محیط کاری که آدم‌ها در آن فقط «نیروی انسانی» نیستند؛ می‌توانند خسته شوند، تشکر کنند و شنیده شوند.",
     mechanics: "Vitamin CC · Night Listener · Happy Call · Literary Play — small rituals for a healthier team experience.",
-    mechanicsFa: "ویتامین CC · شنونده شب · تماس خوشحال · شعرها و نقیضه‌های بامزه؛ آیین‌های کوچک برای حال بهتر تیم.",
-    slides: [53, 54, 55],
+    mechanicsFa: "ویتامین سی‌سی · شنونده شب · تماس خوشحال · شعرها و نقیضه‌های بامزه؛ آیین‌های کوچک برای حال بهتر تیم.",
+    slides: [50, 51, 52, 53, 54],
     captions: [
       "Case 08 Overview: Transforming workplaces into emotionally connected, resilient tribes.",
       "Vitamin CC: Surprise wellness and recognition packs delivering peer appreciation directly to desks.",
@@ -313,7 +313,7 @@ const CASES_DATA = {
     challenge: "Limbik was an intensive entrepreneurship chapter that taught me that strong ideas are not enough; sales, networks, management and structure matter just as much.",
     challengeFa: "لیمبیک برای من یک دوره فشرده کارآفرینی بود؛ جایی که فهمیدم ایده خوب به‌تنهایی کافی نیست و فروش، شبکه، مدیریت و ساختار همان‌قدر مهم‌اند.",
     role: "Marketing Manager & Co-Founder · Neuromarketing Strategy · Consumer Behavior",
-    roleFa: "Marketing Manager & Co-Founder · Neuromarketing Strategy · Consumer Behavior",
+    roleFa: "مدیر مارکتینگ و هم‌بنیان‌گذار · استراتژی نورومارکتینگ · رفتار مصرف‌کننده",
     territory: "Connecting cognitive science and unconscious behavior to practical brand and creative decisions.",
     territoryFa: "وصل‌کردن علوم شناختی و رفتار ناخودآگاه آدم‌ها به تصمیم‌های واقعی برند و خلاقیت.",
     mechanics: "Consumer Research → Biometric & Emotional Measures → Attention Tracking → Creative & Business Decisions.",
@@ -338,12 +338,12 @@ const CASES_DATA = {
     challenge: "Cinema is where I have trained most deeply in character, desire, obstacles, conflict, rhythm and audience attention — the same disciplines that now strengthen my marketing judgment.",
     challengeFa: "سینما جایی است که شخصیت، میل، مانع، کشمکش، ریتم و توجه مخاطب را جدی تمرین کرده‌ام؛ همان چیزهایی که بعداً به تصمیم‌های مارکتینگم عمق داده‌اند.",
     role: "Head Writer · Screenwriter · Writer & Director",
-    roleFa: "Head Writer · Screenwriter · Writer & Director",
+    roleFa: "سرپرست نویسندگان · فیلمنامه‌نویس · نویسنده و کارگردان",
     territory: "Stories that move through character and choice rather than explanation.",
     territoryFa: "ساختن قصه‌هایی که آدم‌ها را با شخصیت و انتخاب جلو ببرند؛ نه با توضیح.",
     mechanics: "Cold Blooded · Beretta: The Story of a Gun · The Last Neigh of a Horse That Dreamed of Becoming a Butterfly · One of These Days Khosrow Will Die.",
     mechanicsFa: "خون‌سرد · برتا: داستان یک اسلحه · آخرین شیهه اسبی که خواب پروانه شدن دیده بود · یکی از همین روزها خسرو می‌میرد.",
-    slides: [56, 58, 59],
+    slides: [55, 56, 58, 59],
     captions: [
       "Case 10 Plate 01: Selected Works — Cold Blooded, Beretta, The Last Neigh of a Horse, Khosrow Will Die.",
       "Case 10 Plate 02: Sarhal Puppet Series (Nasim TV) — Writers' Room Leadership.",
@@ -366,6 +366,9 @@ document.addEventListener("DOMContentLoaded", () => {
   initMobileMenu();
   setupKeyboardShortcuts();
   checkInitialUrlHash();
+  syncPortfolioLanguageLinks();
+  const requestedSlide = Number(new URLSearchParams(location.search).get("slide"));
+  if (Number.isInteger(requestedSlide) && requestedSlide >= 1 && requestedSlide <= TOTAL_SLIDES) openDeck(requestedSlide);
 });
 
 /* ==========================================================================
@@ -523,14 +526,14 @@ function openWorldLanding(caseKey, skipTransition = false) {
       if (node) node.textContent = value;
     };
 
-    setText("worldHeroNum", isRtl ? `کیس ${data.num}` : `Case ${data.num}`);
+    setText("worldHeroNum", isRtl ? `پروژهٔ ${new Intl.NumberFormat("fa").format(Number(data.num))}` : `Case ${data.num}`);
     setText("worldHeroCat", isRtl ? data.categoryFa : data.category);
-    setText("worldHeroTitle", isRtl ? `${data.titleFa} (${data.title})` : `${data.title} (${data.titleFa})`);
+    setText("worldHeroTitle", isRtl ? data.titleFa : data.title);
     setText("worldHeroHeadline", isRtl ? data.headlineFa : data.headline);
 
     // Breadcrumbs & Counter
-    setText("worldBreadcrumbTitle", isRtl ? `${data.num} ${data.titleFa}` : `${data.num} ${data.title}`);
-    setText("worldCounterBadge", isRtl ? `کیس ${data.num} از ۱۰` : `Case ${data.num} of 10`);
+    setText("worldBreadcrumbTitle", isRtl ? data.titleFa : data.title);
+    setText("worldCounterBadge", isRtl ? `پروژهٔ ${new Intl.NumberFormat("fa").format(Number(data.num))} از ۱۰` : `Case ${data.num} of 10`);
 
     // 4 Strategic Pillars
     setText("worldChallenge", isRtl ? data.challengeFa : data.challenge);
@@ -542,7 +545,7 @@ function openWorldLanding(caseKey, skipTransition = false) {
     if (humanExperience) humanExperience.hidden = caseKey !== "nikan";
 
     const worldLanding = document.getElementById("worldLandingView");
-    if (worldLanding) worldLanding.dataset.case = caseKey;
+    if (worldLanding) worldLanding.dataset.world = caseKey;
     const platesHeader = document.querySelector(".plates-section-header");
     if (platesHeader) {
       platesHeader.querySelector(".eyebrow").textContent = caseKey === "nikan"
@@ -575,13 +578,7 @@ function openWorldLanding(caseKey, skipTransition = false) {
         }
       }
 
-      const card = document.createElement("article");
-      card.className = "world-plate-card";
-      card.innerHTML = `
-        <div class="plate-image-stage" onclick="openDeck(${slideNum})" title="${isRtl ? 'مشاهده بزرگ‌تر' : 'View larger'}">
-          <img src="assets/deck/web/page-${pageStr}.jpg" alt="${captionText}" loading="lazy">
-        </div>
-      `;
+      const card = createNativePlate(slideNum);
       if (isNikan) {
         const caption = document.createElement("p");
         caption.className = "nikan-story-caption";
@@ -617,6 +614,7 @@ function openWorldLanding(caseKey, skipTransition = false) {
     if (window.location.hash !== `#world-${caseKey}`) {
       history.pushState(null, "", `#world-${caseKey}`);
     }
+    syncPortfolioLanguageLinks();
   };
 
   if (skipTransition) {
@@ -640,6 +638,7 @@ function navigateToSection(event, targetHash) {
     currentWorldKey = null;
     nav?.classList.remove("mobile-active");
     history.pushState(null, "", targetHash);
+    syncPortfolioLanguageLinks();
     requestAnimationFrame(() => requestAnimationFrame(() => {
       const target = document.getElementById(targetId);
       if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
@@ -665,6 +664,7 @@ function closeWorldLanding(skipTransition = false) {
       }
     }
     history.pushState(null, "", "#cases");
+    syncPortfolioLanguageLinks();
   };
 
   if (skipTransition) {
@@ -682,6 +682,7 @@ function navigateWorld(direction) {
 }
 
 function checkInitialUrlHash() {
+  syncPortfolioLanguageLinks();
   const hash = window.location.hash;
   if (hash.startsWith("#world-")) {
     const key = hash.replace("#world-", "");
@@ -732,10 +733,13 @@ function initDeckLightbox() {
   if (strip && strip.children.length === 0) {
     for (let i = 1; i <= TOTAL_SLIDES; i++) {
       const pageStr = i < 10 ? `0${i}` : `${i}`;
-      const thumb = document.createElement("div");
+      const thumb = document.createElement("button");
+      thumb.type = "button";
       thumb.className = `deck-thumb ${i === 1 ? "active" : ""}`;
       thumb.dataset.slide = i;
-      thumb.innerHTML = `<img src="assets/deck/web/page-${pageStr}.jpg" alt="Slide ${i}" loading="lazy">`;
+      const localized = SLIDE_CONTENT[String(i)][portfolioLanguage()];
+      thumb.textContent = `${new Intl.NumberFormat(portfolioLanguage()).format(i)} · ${localized.title.replace(/\n/g, " ")}`;
+      thumb.setAttribute("aria-label", thumb.textContent);
       thumb.addEventListener("click", () => goToSlide(i));
       strip.appendChild(thumb);
     }
@@ -758,7 +762,7 @@ function initDeckLightbox() {
   // Touch Swipe
   let touchStartX = 0;
   let touchEndX = 0;
-  const slideView = document.getElementById("deckSlideView");
+  const slideView = document.getElementById("deckSlideContent");
 
   if (slideView) {
     slideView.addEventListener("touchstart", (e) => {
@@ -780,12 +784,15 @@ function initDeckLightbox() {
   }
 }
 
+let deckReturnFocus = null;
 function openDeck(slideNum = 1) {
   const modal = document.getElementById("deckModal");
   if (!modal) return;
+  if (!modal.classList.contains("active")) deckReturnFocus = document.activeElement;
   modal.classList.add("active");
   document.body.style.overflow = "hidden";
   goToSlide(slideNum);
+  document.getElementById("deckCloseBtn")?.focus();
 }
 
 function closeDeck() {
@@ -793,6 +800,11 @@ function closeDeck() {
   if (!modal) return;
   modal.classList.remove("active");
   document.body.style.overflow = "";
+  if (deckReturnFocus?.isConnected) deckReturnFocus.focus();
+  const closedUrl = new URL(location.href);
+  closedUrl.searchParams.delete("slide");
+  history.replaceState(null, "", closedUrl.pathname + closedUrl.search + closedUrl.hash);
+  syncPortfolioLanguageLinks();
 }
 
 function goToSlide(index) {
@@ -805,13 +817,18 @@ function goToSlide(index) {
   const counter = document.getElementById("deckCounter");
   const isRtl = document.documentElement.getAttribute("dir") === "rtl";
 
-  if (slideImg) {
-    slideImg.src = `assets/deck/web/page-${pageStr}.jpg`;
-    slideImg.alt = `Portfolio Slide ${index}`;
+  const nativeView = document.getElementById("deckSlideContent");
+  if (nativeView) {
+    nativeView.replaceChildren(createNativePlate(index, true));
+    nativeView.scrollTop = 0;
   }
+  const slideUrl = new URL(location.href);
+  slideUrl.searchParams.set("slide", String(index));
+  history.replaceState(null, "", slideUrl.pathname + slideUrl.search + slideUrl.hash);
+  syncPortfolioLanguageLinks();
 
   if (counter) {
-    counter.textContent = isRtl ? `اسلاید ${index} از ${TOTAL_SLIDES}` : `Slide ${index} of ${TOTAL_SLIDES}`;
+    counter.textContent = isRtl ? `اسلاید ${new Intl.NumberFormat("fa").format(index)} از ${new Intl.NumberFormat("fa").format(TOTAL_SLIDES)}` : `Slide ${index} of ${TOTAL_SLIDES}`;
   }
 
   const thumbs = document.querySelectorAll(".deck-thumb");
@@ -819,9 +836,11 @@ function goToSlide(index) {
     const slideId = parseInt(th.dataset.slide, 10);
     if (slideId === index) {
       th.classList.add("active");
+      th.setAttribute("aria-pressed", "true");
       th.scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" });
     } else {
       th.classList.remove("active");
+      th.setAttribute("aria-pressed", "false");
     }
   });
 }
@@ -868,6 +887,12 @@ function setupKeyboardShortcuts() {
     const isDeckOpen = deckModal && deckModal.classList.contains("active");
 
     if (isDeckOpen) {
+      if (e.key === "Tab") {
+        const focusable = [...deckModal.querySelectorAll("button,a[href],[tabindex='0']")].filter(node => node.getClientRects().length);
+        const first = focusable[0], last = focusable[focusable.length - 1];
+        if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+        else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+      }
       if (e.key === "Escape") closeDeck();
       if (e.key === "ArrowRight") {
         document.documentElement.getAttribute("dir") === "rtl" ? prevSlide() : nextSlide();

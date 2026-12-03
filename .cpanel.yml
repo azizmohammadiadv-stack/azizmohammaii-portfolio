@@ -6,6 +6,8 @@ deployment:
     - /bin/cp index-fa.html $DEPLOYPATH
     - /bin/cp portfolio.css $DEPLOYPATH
     - /bin/cp portfolio.js $DEPLOYPATH
+    - /bin/cp portfolio-content.js $DEPLOYPATH
+    - /bin/cp portfolio-renderer.js $DEPLOYPATH
     - /bin/cp robots.txt $DEPLOYPATH
     - /bin/cp sitemap.xml $DEPLOYPATH
     - /bin/cp .htaccess $DEPLOYPATH
