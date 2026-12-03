@@ -435,6 +435,80 @@ function initWorldLandingNavigation() {
   window.addEventListener("hashchange", checkInitialUrlHash);
 }
 
+const NIKAN_STORY = {
+  "groups": [
+    {
+      "start": 24,
+      "en": "How does the brand speak?",
+      "fa": "برند چگونه حرف می‌زند؟"
+    },
+    {
+      "start": 28,
+      "en": "How is care felt?",
+      "fa": "مراقبت چگونه احساس می‌شود؟"
+    },
+    {
+      "start": 32,
+      "en": "How does life continue?",
+      "fa": "زندگی چگونه ادامه پیدا می‌کند؟"
+    }
+  ],
+  "captions": [
+    {
+      "en": "The promise of “In Praise of Life” becomes a shared direction for the brand.",
+      "fa": "وعدهٔ «در ستایش زندگی» به جهت مشترک برند تبدیل می‌شود."
+    },
+    {
+      "en": "A coordinated visual identity connects everyday hospital touchpoints.",
+      "fa": "هویت بصری هماهنگ، نقاط تماس روزمرهٔ بیمارستان را به هم پیوند می‌دهد."
+    },
+    {
+      "en": "One verbal identity guides communication across departments and touchpoints.",
+      "fa": "یک هویت کلامی مشترک، ارتباط بخش‌ها و نقاط تماس را هدایت می‌کند."
+    },
+    {
+      "en": "Nine redesigned websites carry the same brand direction into digital journeys.",
+      "fa": "نه وب‌سایت بازطراحی‌شده، همان جهت برند را به مسیرهای دیجیتال می‌برند."
+    },
+    {
+      "en": "Care takes a tangible form in bedding, newborn kits and staff uniforms.",
+      "fa": "مراقبت در رختخواب، بسته‌های نوزاد و لباس کارکنان شکل ملموس می‌گیرد."
+    },
+    {
+      "en": "The Tree of Life, café and children’s stories bring warmth into the clinical setting.",
+      "fa": "درخت زندگی، کافه و قصه‌های کودک، گرما را به فضای درمان می‌آورند."
+    },
+    {
+      "en": "Brand, communication, space and services are connected through the patient experience.",
+      "fa": "برند، ارتباطات، فضا و خدمات از مسیر تجربهٔ بیمار به هم متصل می‌شوند."
+    },
+    {
+      "en": "The Simorgh guide extends the story of care beyond discharge.",
+      "fa": "راهنمای سیمرغ، روایت مراقبت را پس از ترخیص ادامه می‌دهد."
+    },
+    {
+      "en": "59,675 weekly steps make nurses’ everyday effort visible through a marathon metaphor.",
+      "fa": "۵۹٬۶۷۵ قدم در هفته، تلاش روزمرهٔ پرستاران را با استعارهٔ ماراتن دیدنی می‌کند."
+    },
+    {
+      "en": "Folding a paper chick turns a shared activity into support for patients in need.",
+      "fa": "ساختن یک جوجهٔ کاغذی، مشارکت جمعی را به حمایت از بیماران نیازمند پیوند می‌دهد."
+    },
+    {
+      "en": "The birth of a child is connected to the continuing life of a tree.",
+      "fa": "تولد یک کودک با ادامهٔ زندگی یک درخت پیوند می‌خورد."
+    },
+    {
+      "en": "A small car-window decal carries care into the family’s journey home.",
+      "fa": "یک برچسب کوچک خودرو، مراقبت را تا مسیر خانهٔ خانواده همراه می‌کند."
+    },
+    {
+      "en": "The brand promise is carried by everyday experiences, before it is explained in words.",
+      "fa": "وعدهٔ برند پیش از توضیح در کلمات، در تجربه‌های روزمره احساس می‌شود."
+    }
+  ]
+};
+
 function openWorldLanding(caseKey, skipTransition = false) {
   const data = CASES_DATA[caseKey];
   if (!data) return;
@@ -464,6 +538,24 @@ function openWorldLanding(caseKey, skipTransition = false) {
     setText("worldTerritory", isRtl ? data.territoryFa : data.territory);
     setText("worldMechanics", isRtl ? data.mechanicsFa : data.mechanics);
 
+    const humanExperience = document.getElementById("nikanHumanExperience");
+    if (humanExperience) humanExperience.hidden = caseKey !== "nikan";
+
+    const worldLanding = document.getElementById("worldLandingView");
+    if (worldLanding) worldLanding.dataset.case = caseKey;
+    const platesHeader = document.querySelector(".plates-section-header");
+    if (platesHeader) {
+      platesHeader.querySelector(".eyebrow").textContent = caseKey === "nikan"
+        ? (isRtl ? "ادامهٔ تجربهٔ انسانی" : "THE HUMAN EXPERIENCE, CONTINUED")
+        : (isRtl ? "خروجی‌ها و شواهد پروژه" : "Outputs & project evidence");
+      platesHeader.querySelector("h2").textContent = caseKey === "nikan"
+        ? (isRtl ? "از وعدهٔ برند تا زندگی روزمره" : "From brand promise to everyday life")
+        : (isRtl ? "مستندات تصویری پروژه" : "Project visual documentation");
+      platesHeader.querySelector("p").textContent = caseKey === "nikan"
+        ? (isRtl ? "این نگاه فقط در فضای بیمارستان نماند؛ در زبان برند، تجربهٔ دیجیتال، اشیای روزمره و برنامه‌های مشارکتی نیکان هم جاری شد." : "This thinking extended beyond the hospital space into the brand’s language, digital experience, everyday objects and Nikan’s participatory programs.")
+        : (isRtl ? "نمونه‌هایی از طرح‌ها و خروجی‌های پروژه. برای مشاهده تصویر بزرگ‌تر، روی آن کلیک کنید." : "Selected project designs and outputs. Click an image to view it larger.");
+    }
+
     // Render Full Monograph Visual Plates
     const container = document.getElementById("worldPlatesContainer");
     container.innerHTML = "";
@@ -471,7 +563,17 @@ function openWorldLanding(caseKey, skipTransition = false) {
     const captions = isRtl ? data.captionsFa : data.captions;
     data.slides.forEach((slideNum, idx) => {
       const pageStr = slideNum < 10 ? `0${slideNum}` : `${slideNum}`;
-      const captionText = captions[idx] || (isRtl ? `پلیت شماره ${idx + 1}` : `Plate ${idx + 1}`);
+      const isNikan = caseKey === "nikan";
+      const captionText = isNikan ? NIKAN_STORY.captions[idx][isRtl ? "fa" : "en"] : (captions[idx] || (isRtl ? `پلیت شماره ${idx + 1}` : `Plate ${idx + 1}`));
+      if (isNikan) {
+        const chapter = NIKAN_STORY.groups.find((group) => group.start === slideNum);
+        if (chapter) {
+          const chapterHeader = document.createElement("h3");
+          chapterHeader.className = "nikan-story-chapter";
+          chapterHeader.textContent = chapter[isRtl ? "fa" : "en"];
+          container.appendChild(chapterHeader);
+        }
+      }
 
       const card = document.createElement("article");
       card.className = "world-plate-card";
@@ -480,6 +582,14 @@ function openWorldLanding(caseKey, skipTransition = false) {
           <img src="assets/deck/web/page-${pageStr}.jpg" alt="${captionText}" loading="lazy">
         </div>
       `;
+      if (isNikan) {
+        const paper = [25, 28, 29, 30, 31, 36].includes(slideNum) ? "warm" : "cream";
+        card.querySelector("img").style.filter = `url(#nikan-paper-${paper})`;
+        const caption = document.createElement("p");
+        caption.className = "nikan-story-caption";
+        caption.textContent = captionText;
+        card.appendChild(caption);
+      }
       container.appendChild(card);
     });
 
