@@ -583,8 +583,6 @@ function openWorldLanding(caseKey, skipTransition = false) {
         </div>
       `;
       if (isNikan) {
-        const paper = [25, 28, 29, 30, 31, 36].includes(slideNum) ? "warm" : "cream";
-        card.querySelector("img").style.filter = `url(#nikan-paper-${paper})`;
         const caption = document.createElement("p");
         caption.className = "nikan-story-caption";
         caption.textContent = captionText;

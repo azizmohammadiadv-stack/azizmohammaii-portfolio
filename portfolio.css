@@ -4526,18 +4526,18 @@ html[dir="rtl"] .cinema-eyebrow,html[dir="rtl"] .eyebrow,html[dir="rtl"] .kicker
  .nikan-evidence p{font-size:12px;}
 }
 
-/* Nikan only: one white editorial canvas from decisions through project outputs. */
-#worldLandingView[data-case="nikan"]{--case-canvas:#fff;--deck-cream:#fff;}
+/* Nikan only: one warm-gray canvas, including the original slide backgrounds. */
+#worldLandingView[data-case="nikan"]{--case-canvas:#F3F0E8;--deck-cream:#F3F0E8;}
 #worldLandingView[data-case="nikan"],
 #worldLandingView[data-case="nikan"] .nikan-human-experience,
 #worldLandingView[data-case="nikan"] .world-plates-section,
 #worldLandingView[data-case="nikan"] .world-plates-section>.container,
 #worldLandingView[data-case="nikan"] .world-plates-container,
 #worldLandingView[data-case="nikan"] .world-plate-card,
-#worldLandingView[data-case="nikan"] .plate-image-stage{background:#fff!important;background-color:#fff!important;}
-#worldLandingView[data-case="nikan"] .plate-image-stage img{mix-blend-mode:normal;}
-#worldLandingView[data-case="nikan"] .plate-image-stage::after{background:#fff!important;}
-.nikan-paper-filters{position:absolute;overflow:hidden;pointer-events:none;}
+#worldLandingView[data-case="nikan"] .plate-image-stage{background:var(--case-canvas)!important;background-color:var(--case-canvas)!important;}
+#worldLandingView[data-case="nikan"] .plate-image-stage img,
+#worldLandingView[data-case="nikan"] .nikan-decision img{mix-blend-mode:darken;filter:none;}
+#worldLandingView[data-case="nikan"] .plate-image-stage::after{background:var(--case-canvas)!important;}
 #worldLandingView[data-case="nikan"] .world-plates-container{gap:28px!important;}
 .nikan-story-chapter,.nikan-story-caption{width:min(84vw,1380px);max-width:100%;margin-inline:auto;color:var(--ink);}
 .nikan-story-chapter{font-size:clamp(22px,2.4vw,32px);line-height:1.6;border-top:1px solid var(--line);padding-top:28px;margin-block:30px 0;}
