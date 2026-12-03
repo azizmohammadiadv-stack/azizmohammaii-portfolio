@@ -78,7 +78,8 @@ function createNativePlate(slideNumber, inDialog = false) {
     button.textContent = lang === "fa" ? "نمایش بزرگ‌تر" : "View larger";
     button.setAttribute("aria-label", `${button.textContent}: ${copy.title}`);
     button.addEventListener("click", () => openDeck(slideNumber));
-    article.appendChild(button);
+    if (lang === "fa") text.appendChild(button);
+    else article.appendChild(button);
   }
   return article;
 }

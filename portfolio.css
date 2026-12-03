@@ -4634,3 +4634,20 @@ html[lang="fa"] .deck-slide-content .native-plate-layout{padding-inline:20px;}
 }
 
 @media(min-width:701px){html[lang="fa"] .native-plate-media img{max-height:460px;}}
+
+/* Persian case rhythm: keep the action with its copy, without a separate footer row. */
+html[lang="fa"] #worldLandingView .world-plates-container{gap:0!important;}
+html[lang="fa"] #worldLandingView .native-plate-layout{padding-block:22px;}
+html[lang="fa"] #worldLandingView .native-plate-open{
+ display:inline-flex;align-items:center;justify-content:center;min-height:44px;
+ margin:16px 0 0;padding:10px 20px;border:1px solid var(--ink);border-radius:8px;
+ background:var(--ink);color:var(--site-canvas);font-size:14px;font-weight:600;line-height:1.6;
+ cursor:pointer;text-decoration:none;transition:background .15s ease;
+}
+html[lang="fa"] #worldLandingView .native-plate-open:hover{background:var(--body);}
+html[lang="fa"] #worldLandingView .native-plate-open:focus-visible{outline:2px solid var(--gold);outline-offset:4px;}
+html[lang="fa"] #worldLandingView .native-plate-body .native-block:last-child{margin-bottom:0;}
+@media(max-width:700px){
+ html[lang="fa"] #worldLandingView .native-plate-layout{padding-block:20px;gap:16px;}
+ html[lang="fa"] #worldLandingView .native-plate-open{margin-top:14px;}
+}
