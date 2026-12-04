@@ -4684,3 +4684,17 @@ html[lang="fa"] #worldLandingView .native-plate-body .native-block:last-child{ma
 }
 
 .azki-case-facts dd bdi{display:block;}
+
+/* Restore the four existing Azki concept artworks alongside their relevant narrative. */
+.azki-context-layout{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,3vw,48px);align-items:center;}
+.azki-workstream-illustrated{grid-template-columns:48px minmax(0,1.1fr) minmax(0,1fr);align-items:start;}
+.azki-case-illustration{margin:0;min-width:0;text-align:center;align-self:center;}
+.azki-case-illustration img{display:block;width:100%;height:auto;max-height:400px;object-fit:contain;mix-blend-mode:darken;}
+.azki-case-illustration figcaption{font-size:12px;color:var(--muted);margin-top:8px;}
+.azki-case-illustration .native-plate-open{display:inline-flex;margin:12px 0 0;padding:8px 16px;min-height:44px;align-items:center;justify-content:center;}
+@media(max-width:700px){
+ .azki-context-layout{grid-template-columns:minmax(0,1fr);gap:18px;}
+ .azki-workstream-illustrated{grid-template-columns:32px minmax(0,1fr);}
+ .azki-workstream-illustrated .azki-case-illustration{grid-column:2;}
+ .azki-case-illustration img{max-height:340px;}
+}

@@ -117,6 +117,25 @@ function createAzkiCaseStudy() {
     root.appendChild(node);
     return node;
   };
+  const illustration = (slideNumber) => {
+    const asset = SLIDE_CONTENT[String(slideNumber)].assets[0];
+    const figure = make("figure", "", "azki-case-illustration");
+    const image = make("img");
+    image.src = asset.src;
+    image.width = asset.width;
+    image.height = asset.height;
+    image.alt = (lang === "fa" ? "تصویر مفهومی: " : "Concept illustration: ") + SLIDE_CONTENT[String(slideNumber)][lang].title;
+    image.loading = "lazy";
+    image.decoding = "async";
+    figure.appendChild(image);
+    figure.appendChild(make("figcaption", lang === "fa" ? "تصویر مفهومی" : "Concept illustration"));
+    const button = make("button", lang === "fa" ? "نمایش بزرگ‌تر" : "View larger", "native-plate-open");
+    button.type = "button";
+    button.setAttribute("aria-label", button.textContent + ": " + SLIDE_CONTENT[String(slideNumber)][lang].title);
+    button.addEventListener("click", () => openDeck(slideNumber));
+    figure.appendChild(button);
+    return figure;
+  };
   const context = section("context", copy.contextTitle);
   const facts = make("dl", "", "azki-case-facts");
   [[lang === "fa" ? "عنوان سازمانی" : "Official role", copy.role, true],
@@ -138,7 +157,10 @@ function createAzkiCaseStudy() {
     facts.appendChild(row);
   });
   context.appendChild(facts);
-  context.appendChild(make("p", copy.context));
+  const contextLayout = make("div", "", "azki-context-layout");
+  contextLayout.appendChild(make("p", copy.context));
+  contextLayout.appendChild(illustration(37));
+  context.appendChild(contextLayout);
   section("challenge", copy.challengeTitle).appendChild(make("p", copy.challenge));
   const approach = section("approach", copy.approachTitle);
   approach.appendChild(make("p", copy.approach));
@@ -152,6 +174,10 @@ function createAzkiCaseStudy() {
     text.appendChild(make("p",stream.status,"azki-delivery-status"));
     text.appendChild(make("p",stream.body));
     article.appendChild(text);
+    if (index < 3) {
+      article.classList.add("azki-workstream-illustrated");
+      article.appendChild(illustration(38 + index));
+    }
     streams.appendChild(article);
   });
   const deliverables = section("deliverables",copy.deliverablesTitle);
