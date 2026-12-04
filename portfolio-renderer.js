@@ -94,3 +94,77 @@ function syncPortfolioLanguageLinks() {
     link.href = target.pathname + target.search + target.hash;
   });
 }
+
+/* Azki has one comprehensive case; the four deck pages remain a compact summary. */
+function createAzkiCaseStudy() {
+  const lang = portfolioLanguage();
+  const copy = AZKI_CASE_STUDY[lang];
+  const root = document.createElement("div");
+  root.className = "azki-case-study";
+  const make = (tag, text, className) => {
+    const node = document.createElement(tag);
+    if (text) node.textContent = text;
+    if (className) node.className = className;
+    return node;
+  };
+  const section = (id, title) => {
+    const node = make("section", "", "azki-case-section");
+    node.id = `azki-${id}`;
+    const heading = make("h3", title);
+    heading.id = `${node.id}-title`;
+    node.setAttribute("aria-labelledby", heading.id);
+    node.appendChild(heading);
+    root.appendChild(node);
+    return node;
+  };
+  const context = section("context", copy.contextTitle);
+  const facts = make("dl", "", "azki-case-facts");
+  [[lang === "fa" ? "عنوان سازمانی" : "Official role", copy.role, true],
+   [lang === "fa" ? "دورهٔ ثبت‌شده" : "Recorded period", copy.period],
+   [lang === "fa" ? "صنعت" : "Industry", copy.industry]].forEach(([label,value,ltr]) => {
+    const row = make("div");
+    row.appendChild(make("dt", label));
+    const detail = make("dd");
+    const isolated = make("bdi", value);
+    if (ltr) isolated.dir = "ltr";
+    if (lang === "fa" && label === "صنعت") {
+      isolated.textContent = "فناوری بیمه";
+      detail.appendChild(isolated);
+      const market = make("bdi", "InsurTech / B2B / B2B2C");
+      market.dir = "ltr";
+      detail.appendChild(market);
+    } else detail.appendChild(isolated);
+    row.appendChild(detail);
+    facts.appendChild(row);
+  });
+  context.appendChild(facts);
+  context.appendChild(make("p", copy.context));
+  section("challenge", copy.challengeTitle).appendChild(make("p", copy.challenge));
+  const approach = section("approach", copy.approachTitle);
+  approach.appendChild(make("p", copy.approach));
+  approach.appendChild(make("blockquote", copy.quote));
+  const streams = section("workstreams", copy.streamsTitle);
+  copy.streams.forEach((stream,index) => {
+    const article = make("article", "", "azki-workstream");
+    article.appendChild(make("span",new Intl.NumberFormat(lang,{minimumIntegerDigits:2}).format(index+1),"azki-stream-number"));
+    const text = make("div");
+    text.appendChild(make("h4",stream.title));
+    text.appendChild(make("p",stream.status,"azki-delivery-status"));
+    text.appendChild(make("p",stream.body));
+    article.appendChild(text);
+    streams.appendChild(article);
+  });
+  const deliverables = section("deliverables",copy.deliverablesTitle);
+  const list = make("dl","","azki-deliverables");
+  copy.deliverables.forEach(([title,status]) => {
+    const row = make("div");row.appendChild(make("dt",title));row.appendChild(make("dd",status));list.appendChild(row);
+  });
+  deliverables.appendChild(list);
+  deliverables.appendChild(make("p",copy.evidence,"azki-evidence-note"));
+  section("insights",copy.insightsTitle).appendChild(make("p",copy.insights));
+  const capabilities = section("capabilities",copy.capabilitiesTitle);
+  const skills = make("ul","","azki-capabilities");
+  copy.capabilities.forEach(skill => skills.appendChild(make("li",skill)));
+  capabilities.appendChild(skills);
+  return root;
+}

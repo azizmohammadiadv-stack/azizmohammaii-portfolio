@@ -171,37 +171,16 @@ const CASES_DATA = {
     ]
   },
   azki: {
-    num: "05",
-    key: "azki",
-    title: "Azki Seller",
-    titleFa: "ازکی سِلِر",
-    category: "B2B Marketing · Sales Enablement · Community",
-    categoryFa: "مارکتینگ سازمانی، توانمندسازی فروش و ارتباط با نمایندگان",
-    headline: "Rebuilding trust with the sales network.",
-    headlineFa: "اعتماد شبکه فروش را باید از نو ساخت.",
-    challenge: "Many insurance sellers saw online platforms as competitors. The marketing challenge was to move the relationship from suspicion toward partnership and professional belonging.",
-    challengeFa: "بخشی از نمایندگان بیمه، پلتفرم آنلاین را رقیب خودشان می‌دیدند. مسئله این بود که این رابطه از سوءظن و فاصله به همکاری و حس هم‌تیمی بودن نزدیک شود.",
-    role: "Brand & Marketing Communication Supervisor · B2B Marketing · Positioning · Event Strategy · Sales Enablement · Community Building",
-    roleFa: "سرپرست برند و ارتباطات بازاریابی · بازاریابی بنگاه‌به‌بنگاه · جایگاه‌سازی · رویداد · توانمندسازی فروش · جامعه‌سازی",
-    territory: "Reframing insurance agents as people behind the everyday security of families.",
-    territoryFa: "نمایندهٔ بیمه را نه فروشنده، که یکی از آدم‌های پشت آرامش خانواده تعریف کردیم.",
-    mechanics: "Ba Hamim Convention → Original Song → Recognition Rituals → Digital Sales Tool → Community & Belonging.",
-    mechanicsFa: "همایش «باهمیم» → ترانه اختصاصی → قدردانی و آیین‌ها → ابزار فروش دیجیتال → حس جامعه و تعلق.",
-    slides: [37, 38, 39, 40],
-    captions: [
-      "Case 05 Overview: Transforming a B2B network into a brotherhood of professional pride.",
-      "Strategic Alignment: Positioning Azki Seller not as an overlord, but as a sales amplifier.",
-      "Flagship Convention: 'Ba Hamim' at Milad Tower gathering thousands of agents under one banner.",
-      "The Anthem: Custom-written anthem lyrics uniting diverse regional agents into a shared voice.",
-      "Rituals of Belonging: Trophies, badges and ongoing community mechanisms sustaining motivation."
-    ],
-    captionsFa: [
-      "پلیت ۰۱ / ۵: نمای کلی کیس ۰۵: تبدیل شبکه فروش B2B به جامعه‌ای سرشار از غرور و همبستگی.",
-      "پلیت ۰۲ / ۵: هم‌راستایی استراتژیک: بازتعریف ازکی سِلِر نه به عنوان رقیب، بلکه بال پرواز نمایندگان.",
-      "پلیت ۰۳ / ۵: همایش بزرگ «با همیم»: گردهمایی پرشور هزاران نماینده بیمه در سالن همایش‌های برج میلاد.",
-      "پلیت ۰۴ / ۵: ترانه اختصاصی: سرایش اشعار انگیزشی و هم‌آوایی جمعی نمایندگان سراسر کشور.",
-      "پلیت ۰۵ / ۵: آیین‌های ماندگاری: مدال‌های قدردانی و مکانیک‌های همیشگی حفظ انگیزه و تعلق سازمانی."
-    ]
+    num: "05", key: "azki", title: "Azki Seller", titleFa: "ازکی‌سلر",
+    category: "InsurTech / B2B / B2B2C", categoryFa: "فناوری بیمه / کسب‌وکارهای سازمانی و شبکهٔ فروش",
+    headline: AZKI_CASE_STUDY.en.title,
+    headlineFa: AZKI_CASE_STUDY.fa.title,
+    challenge: AZKI_CASE_STUDY.en.challenge, challengeFa: AZKI_CASE_STUDY.fa.challenge,
+    role: "Supervisor Communication Manager", roleFa: "Supervisor Communication Manager",
+    territory: AZKI_CASE_STUDY.en.approach, territoryFa: AZKI_CASE_STUDY.fa.approach,
+    mechanics: "Six workstreams in trust, positioning, narrative, enablement, CX and communication.",
+    mechanicsFa: "شش محور در اعتماد، جایگاه‌یابی، روایت، توانمندسازی، تجربهٔ مشتری و ارتباطات.",
+    slides: [37, 38, 39, 40], captions: [], captionsFa: []
   },
   gamify: {
     num: "06",
@@ -546,6 +525,8 @@ function openWorldLanding(caseKey, skipTransition = false) {
 
     const worldLanding = document.getElementById("worldLandingView");
     if (worldLanding) worldLanding.dataset.world = caseKey;
+    const pillars = document.querySelector(".world-pillars-section");
+    if (pillars) pillars.hidden = caseKey === "azki";
     const platesHeader = document.querySelector(".plates-section-header");
     if (platesHeader) {
       platesHeader.querySelector(".eyebrow").textContent = caseKey === "nikan"
@@ -559,12 +540,20 @@ function openWorldLanding(caseKey, skipTransition = false) {
         : (isRtl ? "نمونه‌هایی از طرح‌ها و خروجی‌های پروژه. برای مشاهده تصویر بزرگ‌تر، روی آن کلیک کنید." : "Selected project designs and outputs. Click an image to view it larger.");
     }
 
+    if (caseKey === "azki" && platesHeader) {
+      const copy = AZKI_CASE_STUDY[isRtl ? "fa" : "en"];
+      platesHeader.querySelector(".eyebrow").textContent = isRtl ? "شناخت انسان، استراتژی برند و توانمندسازی فروشنده" : "HUMAN INSIGHT, BRAND STRATEGY & SELLER ENABLEMENT";
+      platesHeader.querySelector("h2").textContent = isRtl ? "از شناخت فروشنده تا طراحی مسیر رشد" : "From seller insight to growth strategy";
+      platesHeader.querySelector("p").textContent = copy.intro;
+    }
+
     // Render Full Monograph Visual Plates
     const container = document.getElementById("worldPlatesContainer");
     container.innerHTML = "";
 
     const captions = isRtl ? data.captionsFa : data.captions;
-    data.slides.forEach((slideNum, idx) => {
+    if (caseKey === "azki") container.appendChild(createAzkiCaseStudy());
+    else data.slides.forEach((slideNum, idx) => {
       const pageStr = slideNum < 10 ? `0${slideNum}` : `${slideNum}`;
       const isNikan = caseKey === "nikan";
       const captionText = isNikan ? NIKAN_STORY.captions[idx][isRtl ? "fa" : "en"] : (captions[idx] || (isRtl ? `پلیت شماره ${idx + 1}` : `Plate ${idx + 1}`));

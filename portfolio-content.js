@@ -1655,24 +1655,12 @@ const SLIDE_CONTENT = {
   },
   "37": {
     "en": {
-      "eyebrow": "CASE 05 / AZKI SELLER",
-      "title": "Seller trust\nbecomes growth.",
+      "eyebrow": "AZKI SELLER / CASE SUMMARY",
+      "title": "Azki Seller — Designing Trust, Empowering Growth",
       "blocks": [
         {
           "kind": "text",
-          "text": "Turning a B2B insurance network into a story of empowerment."
-        },
-        {
-          "kind": "text",
-          "text": "In insurance sales, trust is part of the product, the relationship and the business model.\nAzki Seller needed to communicate its role as infrastructure for sellers’ growth."
-        },
-        {
-          "kind": "label",
-          "text": "CREATIVE ROLE"
-        },
-        {
-          "kind": "text",
-          "text": "corporate storytelling · trust narrative · seller communication · growth messaging"
+          "text": "My official organizational title was Supervisor Communication Manager. My contribution drew on human insight, brand strategy, customer experience, growth innovation, narrative architecture and creative direction. My work at Azki Seller focused on understanding insurance sellers, examining barriers to trust, developing brand positioning and shaping the corporate narrative. I connected human and behavioral insight with business questions, then translated that understanding into brand strategy, customer experience and creative growth proposals."
         }
       ]
     },
@@ -1680,40 +1668,32 @@ const SLIDE_CONTENT = {
       {
         "src": "assets/deck/art/art-99f9b6af993fb7.webp",
         "width": 1200,
-        "height": 907
+        "height": 907,
+        "label": {
+          "fa": "تصویر مفهومی پورتفولیو؛ سند اجرای پروژه نیست",
+          "en": "Portfolio concept illustration, not evidence of implementation"
+        }
       }
     ],
     "fa": {
-      "eyebrow": "پروژهٔ ۰۵ / ازکی سلر",
-      "title": "اعتماد فروشنده،\nزمینهٔ رشد می‌شود",
+      "eyebrow": "ازکی‌سلر / خلاصهٔ کیس",
+      "title": "ازکی‌سلر؛ معماری اعتماد و طراحی مسیر رشد",
       "blocks": [
         {
           "kind": "text",
-          "text": "در ازکی سلر، مسئله این بود که نقش پلتفرم در توانمندکردن فروشندگان بیمه روشن‌تر شود. اعتماد به محصول، رابطه با مشتری و قواعد همکاری به هم وابسته بودند. کار من بر روایت سازمانی، ارتباط با فروشندگان و بیان این نقش در مسیر رشد شبکهٔ فروش متمرکز بود."
+          "text": "عنوان سازمانی من در این تجربه «Supervisor Communication Manager» بود. حوزهٔ مشارکتم شناخت انسان و رفتار مخاطب، استراتژی برند، تجربهٔ مشتری، نوآوری رشد، معماری روایت و هدایت خلاقیت را در بر می‌گرفت. فعالیت من در ازکی‌سلر بر شناخت رفتار شبکهٔ فروش بیمه، تحلیل موانع اعتماد، توسعهٔ جایگاه‌یابی برند و طراحی روایت سازمانی متمرکز بود. از شناخت دغدغه‌های فروشندگان شروع کردم تا این شناخت را به تصمیم‌های برند، تجربهٔ مشتری و پیشنهادهای خلاقه برای رشد پیوند بدهم."
         }
       ]
     }
   },
   "38": {
     "en": {
-      "eyebrow": "TRUST-BUILDING SYSTEM",
-      "title": "Trust is\nstructural.",
+      "eyebrow": "AZKI SELLER / CASE SUMMARY",
+      "title": "Trust as a Growth Infrastructure",
       "blocks": [
         {
           "kind": "text",
-          "text": "Seller trust had to be designed into the system."
-        },
-        {
-          "kind": "text",
-          "text": "The issue was not emotional only. Sellers needed clarity around customer ownership, portfolio data, renewal behavior, commission rules, support quality and platform conflict.\nThe narrative had to make empowerment visible — through rules, tools and proof."
-        },
-        {
-          "kind": "label",
-          "text": "TRUST DEVICES"
-        },
-        {
-          "kind": "text",
-          "text": "customer ownership · data clarity · renewal logic · support · commission transparency"
+          "text": "I examined potential conflict between Azki’s direct channel and its agent network, including concerns about customer ownership, data, portfolios and renewals. Analysis of sellers’ behavioral and economic resistance informed a framework of 61 critical questions for evaluating brand claims. This treated trust as a matter of working arrangements and seller interests, extending the inquiry beyond advertising and communication."
         }
       ]
     },
@@ -1721,40 +1701,32 @@ const SLIDE_CONTENT = {
       {
         "src": "assets/deck/art/art-4e09bedcb5709c.webp",
         "width": 1200,
-        "height": 900
+        "height": 900,
+        "label": {
+          "fa": "تصویر مفهومی پورتفولیو؛ سند اجرای پروژه نیست",
+          "en": "Portfolio concept illustration, not evidence of implementation"
+        }
       }
     ],
     "fa": {
-      "eyebrow": "نظام اعتمادسازی",
-      "title": "اعتماد،\nدر ساختار شکل می‌گیرد",
+      "eyebrow": "ازکی‌سلر / خلاصهٔ کیس",
+      "title": "اعتماد به‌عنوان زیرساخت رشد",
       "blocks": [
         {
           "kind": "text",
-          "text": "برای فروشندهٔ بیمه، اعتماد به پاسخ‌های روشن وابسته است: مشتری متعلق به چه کسی است؟ اطلاعات سبد بیمه و تمدید چگونه در اختیار او قرار می‌گیرد؟ قواعد کارمزد و کیفیت پشتیبانی چیست و تعارض با پلتفرم چطور مدیریت می‌شود؟ روایتی که طراحی می‌کردیم باید توانمندسازی را به همین قواعد، ابزارها و شواهد پیوند می‌داد. برای همین، حرف‌زدن از اعتماد باید از بیان کلیِ همراهی عبور می‌کرد و به پرسش‌های واقعی کار فروشنده می‌رسید؛ همان جاهایی که کیفیت رابطه با پلتفرم برای او معنا پیدا می‌کند."
+          "text": "تعارض بالقوهٔ کانال مستقیم ازکی با شبکهٔ نمایندگان و دغدغه‌های مالکیت مشتری، داده، پرتفوی و تمدید را بررسی کردم. تحلیل مقاومت‌های رفتاری و اقتصادی فروشندگان، مبنای توسعهٔ چارچوب ۶۱ پرسش انتقادی برای ارزیابی ادعاهای برند شد. این نگاه، اعتماد را به قواعد رابطه و منافع فروشنده پیوند می‌داد و دامنهٔ بررسی را از پیام‌های تبلیغاتی فراتر می‌برد."
         }
       ]
     }
   },
   "39": {
     "en": {
-      "eyebrow": "CORPORATE NARRATIVE SYSTEM",
-      "title": "Tools become\ngrowth infrastructure.",
+      "eyebrow": "AZKI SELLER / CASE SUMMARY",
+      "title": "From Platform to Growth Infrastructure",
       "blocks": [
         {
           "kind": "text",
-          "text": "From “we give sellers tools” to “we build the system that helps the market grow.”"
-        },
-        {
-          "kind": "text",
-          "text": "Azki Seller’s narrative links better tools with stronger sellers, wider access, greater demand and income opportunities. The creative system turns this business logic into a clear story of empowerment."
-        },
-        {
-          "kind": "label",
-          "text": "NARRATIVE SHIFT"
-        },
-        {
-          "kind": "text",
-          "text": "tools → empowerment → access → demand → income → stronger network"
+          "text": "I developed a positioning framework that defined Azki Seller as infrastructure for the growth of its sales network. The narrative presented people and technology as complementary, with a value proposition organized around Access, Sell, Operate and Grow. Deliverables included the design and authoring of a 19-slide corporate deck and a conceptual ecosystem growth cycle. Technology behind the seller. Opportunity ahead."
         }
       ]
     },
@@ -1762,40 +1734,32 @@ const SLIDE_CONTENT = {
       {
         "src": "assets/deck/art/art-634fd3eb4cbd84.webp",
         "width": 1200,
-        "height": 900
+        "height": 900,
+        "label": {
+          "fa": "تصویر مفهومی پورتفولیو؛ سند اجرای پروژه نیست",
+          "en": "Portfolio concept illustration, not evidence of implementation"
+        }
       }
     ],
     "fa": {
-      "eyebrow": "نظام روایت سازمانی",
-      "title": "ابزارها،\nزیرساخت رشد می‌شوند",
+      "eyebrow": "ازکی‌سلر / خلاصهٔ کیس",
+      "title": "از پلتفرم تا زیرساخت رشد شبکهٔ فروش",
       "blocks": [
         {
           "kind": "text",
-          "text": "در روایت ازکی سلر، ابزار بهتر نقطهٔ شروع بود. ایده این بود که فروشنده با ابزار مناسب توانمندتر شود، به بازار گسترده‌تری دسترسی پیدا کند و فرصت بیشتری برای ایجاد تقاضا و درآمد داشته باشد. این منطق کسب‌وکار را به داستانی روشن از رشد فروشنده و تقویت شبکه تبدیل کردیم؛ مسیری برای بیان ارزش پلتفرم، نه ادعای نتیجهٔ اندازه‌گیری‌شده."
+          "text": "چارچوب جایگاه‌یابی ازکی‌سلر را با تعریف برند به‌عنوان زیرساخت رشد شبکهٔ فروش توسعه دادم. روایت، بر مکمل‌بودن انسان و فناوری تکیه داشت و ارزش پیشنهادی را در چهار لایهٔ دسترسی، فروش، ادارهٔ کار و رشد (Access, Sell, Operate, Grow) صورت‌بندی می‌کرد. طراحی و تدوین دک سازمانی ۱۹ اسلایدی و مدل مفهومی چرخهٔ رشد اکوسیستم، از خروجی‌های این محور بود. فناوری پشت فروشنده؛ فرصت پیش روی او."
         }
       ]
     }
   },
   "40": {
     "en": {
-      "eyebrow": "BAHAMIM / CREATIVE TERRITORIES",
-      "title": "Togetherness\nneeds a language.",
+      "eyebrow": "AZKI SELLER / CASE SUMMARY",
+      "title": "Six workstreams",
       "blocks": [
         {
           "kind": "text",
-          "text": "Designing a layered creative territory for seller events, tools and reporting."
-        },
-        {
-          "kind": "text",
-          "text": "The event narrative was built as one central idea supported by executional layers: trust, seller network, tool experience and story-led reporting.\nThe goal was to make a B2B event feel coherent, human and memorable."
-        },
-        {
-          "kind": "label",
-          "text": "TERRITORIES"
-        },
-        {
-          "kind": "text",
-          "text": "Mehr-e Farda · Rahbaladha · Ayare Tajrobe · Edame Darad"
+          "text": "Turning Business Data into Brand Narrative: Narrative revision & concept development. Growth Kit / Seller Enablement: Concept development & strategic proposal. Seller Behavioral Discovery & CX: Review, analysis & framework design. Integrated Marketing & Communication Strategy: Proposed plan & analytical reporting. Deliverables are described at a professional summary level. Internal documents, confidential data and unapproved images of actual outputs are not displayed. The account is based on information confirmed by the portfolio owner and makes no claim of measured commercial results."
         }
       ]
     },
@@ -1803,16 +1767,20 @@ const SLIDE_CONTENT = {
       {
         "src": "assets/deck/art/art-7c2eb300b782b8.webp",
         "width": 1200,
-        "height": 900
+        "height": 900,
+        "label": {
+          "fa": "تصویر مفهومی پورتفولیو؛ سند اجرای پروژه نیست",
+          "en": "Portfolio concept illustration, not evidence of implementation"
+        }
       }
     ],
     "fa": {
-      "eyebrow": "باهمیم / قلمروهای خلاقه",
-      "title": "با هم بودن،\nزبان خودش را می‌خواهد",
+      "eyebrow": "ازکی‌سلر / خلاصهٔ کیس",
+      "title": "شش محور کار",
       "blocks": [
         {
           "kind": "text",
-          "text": "برای «باهمیم»، قلمروهایی خلاقه با نام‌های «مهر فردا»، «راه‌بلدها»، «عیار تجربه» و «ادامه دارد» طراحی کردیم. ایدهٔ مرکزی، پیوند اعتماد، شبکهٔ فروشندگان، تجربهٔ ابزار و روایت رویداد بود تا این بخش‌ها برای مخاطب حرفه‌ای، تجربه‌ای انسانی و منسجم بسازند."
+          "text": "از دادهٔ کسب‌وکار تا روایت برند: بازنویسی و توسعهٔ کانسپت. کلید رشد؛ توانمندسازی فروشندگان: توسعهٔ مفهوم و پیشنهاد استراتژیک. شناخت رفتار فروشندگان و تجربهٔ مشتری: بررسی، تحلیل و طراحی چارچوب. استراتژی یکپارچهٔ مارکتینگ و ارتباطات: برنامهٔ پیشنهادی و گزارش تحلیلی. در این نسخه، خروجی‌ها در سطح شرح حرفه‌ای معرفی شده‌اند. اسناد داخلی، داده‌های محرمانه و تصاویر واقعیِ فاقد مجوز انتشار نمایش داده نمی‌شوند. این اطلاعات بر پایهٔ شرح تأییدشدهٔ صاحب پورتفولیو است و نتیجهٔ تجاری اندازه‌گیری‌شده‌ای را ادعا نمی‌کند."
         }
       ]
     }
@@ -3081,5 +3049,189 @@ const SLIDE_CONTENT = {
         }
       ]
     }
+  }
+};
+
+/* Public case narrative: owner-confirmed scope, no internal source documents. */
+const AZKI_CASE_STUDY = {
+  "fa": {
+    "title": "ازکی‌سلر؛ معماری اعتماد و طراحی مسیر رشد",
+    "intro": "فعالیت من در ازکی‌سلر بر شناخت رفتار شبکهٔ فروش بیمه، تحلیل موانع اعتماد، توسعهٔ جایگاه‌یابی برند و طراحی روایت سازمانی متمرکز بود. از شناخت دغدغه‌های فروشندگان شروع کردم تا این شناخت را به تصمیم‌های برند، تجربهٔ مشتری و پیشنهادهای خلاقه برای رشد پیوند بدهم.",
+    "contextTitle": "نقش و زمینهٔ همکاری",
+    "role": "Supervisor Communication Manager",
+    "period": "۲۰۲۶",
+    "industry": "فناوری بیمه، بازار سازمانی و شبکهٔ فروش واسطه‌ای (InsurTech / B2B / B2B2C)",
+    "context": "عنوان سازمانی من در این تجربه «Supervisor Communication Manager» بود. حوزهٔ مشارکتم شناخت انسان و رفتار مخاطب، استراتژی برند، تجربهٔ مشتری، نوآوری رشد، معماری روایت و هدایت خلاقیت را در بر می‌گرفت.",
+    "challengeTitle": "مسئلهٔ کسب‌وکار",
+    "challenge": "در رابطهٔ پلتفرم و فروشنده، پرسش‌های مالکیت مشتری، دسترسی به داده و پرتفوی، تمدید و تعارض بالقوه با کانال مستقیم، بر اعتماد اثر می‌گذارند. مسئله این بود که وعدهٔ توانمندسازی با قواعد همکاری، ابزارهای قابل‌استفاده و فرصت‌های واقعیِ پیش روی فروشنده پیوند پیدا کند.",
+    "approachTitle": "رویکرد استراتژیک",
+    "approach": "کار را با بررسی گزارش‌ها و مطالعات موجود و صورت‌بندی پرسش‌های انتقادی پیش بردم. سپس این تحلیل را به چارچوب جایگاه‌یابی، معماری ارزش پیشنهادی و روایت سازمانی وصل کردم. در ادامه، پیشنهادهایی برای توانمندسازی فروشندگان، تجربهٔ مشتری و ارتباطات یکپارچه توسعه دادم.",
+    "quote": "فناوری پشت فروشنده؛ فرصت پیش روی او.",
+    "streamsTitle": "شش محور کار",
+    "streams": [
+      {
+        "title": "اعتماد به‌عنوان زیرساخت رشد",
+        "status": "تحلیل و توسعهٔ چارچوب",
+        "body": "تعارض بالقوهٔ کانال مستقیم ازکی با شبکهٔ نمایندگان و دغدغه‌های مالکیت مشتری، داده، پرتفوی و تمدید را بررسی کردم. تحلیل مقاومت‌های رفتاری و اقتصادی فروشندگان، مبنای توسعهٔ چارچوب ۶۱ پرسش انتقادی برای ارزیابی ادعاهای برند شد. این نگاه، اعتماد را به قواعد رابطه و منافع فروشنده پیوند می‌داد و دامنهٔ بررسی را از پیام‌های تبلیغاتی فراتر می‌برد."
+      },
+      {
+        "title": "از پلتفرم تا زیرساخت رشد شبکهٔ فروش",
+        "status": "تدوین جایگاه‌یابی و خروجی روایی",
+        "body": "چارچوب جایگاه‌یابی ازکی‌سلر را با تعریف برند به‌عنوان زیرساخت رشد شبکهٔ فروش توسعه دادم. روایت، بر مکمل‌بودن انسان و فناوری تکیه داشت و ارزش پیشنهادی را در چهار لایهٔ دسترسی، فروش، ادارهٔ کار و رشد (Access, Sell, Operate, Grow) صورت‌بندی می‌کرد. طراحی و تدوین دک سازمانی ۱۹ اسلایدی و مدل مفهومی چرخهٔ رشد اکوسیستم، از خروجی‌های این محور بود."
+      },
+      {
+        "title": "از دادهٔ کسب‌وکار تا روایت برند",
+        "status": "بازنویسی و توسعهٔ کانسپت",
+        "body": "در بازنگری روایت گزارش سالانه، داده‌های کسب‌وکار را از منظر معنایی که برای مخاطب می‌سازند بررسی کردم. کانسپت همراهی و زبان روایی مسیر، نقشه و فرصت را توسعه دادم و تیترها و متن‌های تحلیلی را بازنوشتم. مسیرهای خلاقهٔ «باهمیم» و کانسپت‌های ویدئوی سازمانی نیز در امتداد همین روایت شکل گرفتند."
+      },
+      {
+        "title": "کلید رشد؛ توانمندسازی فروشندگان",
+        "status": "توسعهٔ مفهوم و پیشنهاد استراتژیک",
+        "body": "«کلید رشد» و بستهٔ محتوا (Content Kit) را به‌عنوان پیشنهادی برای پشتیبانی بازاریابی از فروشندگان مستقل طراحی کردم. تمرکز طرح بر ساخت توانایی تولید محتوا، حضور دیجیتال و توسعهٔ برند شخصی بود. رویکرد پیشنهادی، از کارآفرینی اجتماعی و ظرفیت متخصصان خلاقه استفاده می‌کرد تا فروشنده قابلیت رشد بسازد و تنها به مشوق فروش متکی نباشد. این پروژه در مرحلهٔ توسعهٔ مفهوم و پیشنهاد استراتژیک بود."
+      },
+      {
+        "title": "شناخت رفتار فروشندگان و تجربهٔ مشتری",
+        "status": "بررسی، تحلیل و طراحی چارچوب",
+        "body": "گزارش‌های داخلی و داده‌های کسب‌وکار، مطالعات فعال‌سازی و ماندگاری فروشندگان و موانع فروش بیمهٔ بدنه در میان فروشندگان برتر را بررسی و تحلیل کردم. مشارکتم شامل طراحی چارچوب مصاحبه‌های بخش‌بندی‌شده، پرسش‌های استخراج داستان موفقیت، پرسشنامهٔ تجربهٔ رویداد و تحلیل راهنمای ارتباطی «راه‌بلد» بود. پژوهش‌های اولیهٔ سایر همکاران، مبنای بررسی من بودند و اجرای آن‌ها را به خودم نسبت نمی‌دهم."
+      },
+      {
+        "title": "استراتژی یکپارچهٔ مارکتینگ و ارتباطات",
+        "status": "برنامهٔ پیشنهادی و گزارش تحلیلی",
+        "body": "برنامهٔ پیشنهادی مارکتینگ ۳۶۰ درجه، جهت‌گیری ارتباطات برند و مسیرهای محتوایی شبکهٔ فروش را توسعه دادم. چارچوب داستان‌های موفقیت، ایده‌های تجربهٔ رویداد و هدیه‌های معنادار را نیز در این مسیر طراحی کردم و یافته‌ها و پیشنهادها را در گزارش‌های تحلیلی مدیریتی صورت‌بندی کردم. این شرح، دامنهٔ پیشنهادها و خروجی‌های تدوین‌شده را نشان می‌دهد و به معنی اجرای کامل برنامه نیست."
+      }
+    ],
+    "deliverablesTitle": "خروجی‌های منتخب",
+    "deliverables": [
+      [
+        "چارچوب ۶۱ پرسش انتقادی",
+        "توسعهٔ چارچوب ارزیابی ادعاهای برند"
+      ],
+      [
+        "دک سازمانی ۱۹ اسلایدی",
+        "طراحی و تدوین روایت و ساختار"
+      ],
+      [
+        "جایگاه‌یابی و معماری ارزش پیشنهادی",
+        "چهار لایهٔ Access, Sell, Operate, Grow و چرخهٔ مفهومی رشد"
+      ],
+      [
+        "گزارش سالانه، باهمیم و ویدئوی سازمانی",
+        "بازنگری متن و توسعهٔ مسیرهای روایی و کانسپت"
+      ],
+      [
+        "کلید رشد و بستهٔ محتوا",
+        "پیشنهاد استراتژیک در مرحلهٔ توسعهٔ مفهوم"
+      ],
+      [
+        "چارچوب‌های شناخت فروشنده و تجربهٔ مشتری",
+        "تحلیل مطالعات موجود و طراحی مصاحبه و پرسشنامه"
+      ],
+      [
+        "برنامهٔ ۳۶۰ درجه و داستان‌های موفقیت",
+        "برنامهٔ پیشنهادی، چارچوب محتوا و گزارش مدیریتی"
+      ]
+    ],
+    "evidence": "در این نسخه، خروجی‌ها در سطح شرح حرفه‌ای معرفی شده‌اند. اسناد داخلی، داده‌های محرمانه و تصاویر واقعیِ فاقد مجوز انتشار نمایش داده نمی‌شوند. این اطلاعات بر پایهٔ شرح تأییدشدهٔ صاحب پورتفولیو است و نتیجهٔ تجاری اندازه‌گیری‌شده‌ای را ادعا نمی‌کند.",
+    "insightsTitle": "برداشت‌های استراتژیک",
+    "insights": "برای من، اعتماد فروشنده وقتی معنای عملی پیدا می‌کند که وعدهٔ برند با مالکیت مشتری، شفافیت قواعد و کیفیت ابزار و پشتیبانی هماهنگ باشد. توانمندسازی نیز به قابلیت‌هایی وابسته است که فروشنده بتواند در کار روزمره به کار بگیرد. روایت سازمانی باید این پیوند را روشن کند و پیشنهاد رشد را با شواهد و قواعد رابطه همراه سازد.",
+    "capabilitiesTitle": "توانمندی‌های به‌کارگرفته‌شده",
+    "capabilities": [
+      "شناخت انسان و رفتار مخاطب",
+      "استراتژی برند",
+      "تجربهٔ مشتری",
+      "نوآوری رشد",
+      "معماری روایت",
+      "هدایت خلاقیت"
+    ]
+  },
+  "en": {
+    "title": "Azki Seller — Designing Trust, Empowering Growth",
+    "intro": "My work at Azki Seller focused on understanding insurance sellers, examining barriers to trust, developing brand positioning and shaping the corporate narrative. I connected human and behavioral insight with business questions, then translated that understanding into brand strategy, customer experience and creative growth proposals.",
+    "contextTitle": "Role & context",
+    "role": "Supervisor Communication Manager",
+    "period": "2026",
+    "industry": "InsurTech / B2B / B2B2C",
+    "context": "My official organizational title was Supervisor Communication Manager. My contribution drew on human insight, brand strategy, customer experience, growth innovation, narrative architecture and creative direction.",
+    "challengeTitle": "Business challenge",
+    "challenge": "The relationship between a platform and its sellers raises questions about customer ownership, portfolio data, renewals and potential conflict with the direct channel. The challenge was to connect the promise of seller empowerment with clear working arrangements, useful tools and opportunities sellers could recognize in their own businesses.",
+    "approachTitle": "Strategic approach",
+    "approach": "I reviewed existing reports and research, developed critical questions and used that analysis to inform positioning, value proposition architecture and the corporate narrative. I then developed proposals for seller enablement, customer experience and integrated communication.",
+    "quote": "Technology behind the seller. Opportunity ahead.",
+    "streamsTitle": "Six workstreams",
+    "streams": [
+      {
+        "title": "Trust as a Growth Infrastructure",
+        "status": "Analysis & framework development",
+        "body": "I examined potential conflict between Azki’s direct channel and its agent network, including concerns about customer ownership, data, portfolios and renewals. Analysis of sellers’ behavioral and economic resistance informed a framework of 61 critical questions for evaluating brand claims. This treated trust as a matter of working arrangements and seller interests, extending the inquiry beyond advertising and communication."
+      },
+      {
+        "title": "From Platform to Growth Infrastructure",
+        "status": "Positioning & authored deliverables",
+        "body": "I developed a positioning framework that defined Azki Seller as infrastructure for the growth of its sales network. The narrative presented people and technology as complementary, with a value proposition organized around Access, Sell, Operate and Grow. Deliverables included the design and authoring of a 19-slide corporate deck and a conceptual ecosystem growth cycle."
+      },
+      {
+        "title": "Turning Business Data into Brand Narrative",
+        "status": "Narrative revision & concept development",
+        "body": "I revisited the annual report narrative to consider what business data could mean to its audience. I developed a concept of companionship and a narrative language of routes, maps and opportunities, rewriting headlines and analytical copy. Creative routes for Bahamim and corporate video concepts extended the same narrative direction."
+      },
+      {
+        "title": "Growth Kit / Seller Enablement",
+        "status": "Concept development & strategic proposal",
+        "body": "I developed the “Growth Key” concept and a Content Kit proposal to support independent sellers with marketing. The focus was on building capabilities in content production, digital presence and personal branding. The proposal combined a social entrepreneurship approach with the capacity of creative specialists, helping sellers develop growth capabilities beyond sales incentives. This work remained at the concept and strategic proposal stage."
+      },
+      {
+        "title": "Seller Behavioral Discovery & CX",
+        "status": "Review, analysis & framework design",
+        "body": "I reviewed internal reports, business data, seller activation and retention studies, and barriers to motor own-damage insurance sales among top sellers. My contribution included segmented interview frameworks, success-story questions, an event experience questionnaire and analysis of the Rahbalad communication guide. Research conducted by colleagues informed my analysis; I do not claim authorship of their original studies."
+      },
+      {
+        "title": "Integrated Marketing & Communication Strategy",
+        "status": "Proposed plan & analytical reporting",
+        "body": "I developed a proposed 360-degree marketing plan, brand communication direction and content routes for the sales network. This also covered a Success Stories framework, event experience ideas, meaningful gifting concepts and analytical management reports. These describe proposals and authored outputs, without implying that the full program was implemented."
+      }
+    ],
+    "deliverablesTitle": "Selected deliverables",
+    "deliverables": [
+      [
+        "61-question critical framework",
+        "Framework for evaluating brand claims"
+      ],
+      [
+        "19-slide corporate deck",
+        "Narrative, structure, design and authoring"
+      ],
+      [
+        "Positioning & value proposition",
+        "Access, Sell, Operate, Grow and a conceptual growth cycle"
+      ],
+      [
+        "Annual report, Bahamim & corporate video",
+        "Narrative revision, creative routes and concepts"
+      ],
+      [
+        "Growth Key & Content Kit",
+        "Strategic proposal at concept development stage"
+      ],
+      [
+        "Seller discovery & CX frameworks",
+        "Review of existing research, interview and questionnaire design"
+      ],
+      [
+        "360-degree plan & Success Stories",
+        "Proposed plan, content framework and management reporting"
+      ]
+    ],
+    "evidence": "Deliverables are described at a professional summary level. Internal documents, confidential data and unapproved images of actual outputs are not displayed. The account is based on information confirmed by the portfolio owner and makes no claim of measured commercial results.",
+    "insightsTitle": "Strategic insights",
+    "insights": "My central insight was that seller trust depends on how the brand promise aligns with customer ownership, transparent rules, tools and support. Enablement needs capabilities that sellers can use in everyday work. The corporate narrative should make that connection clear and support the growth proposition with evidence and workable relationships.",
+    "capabilitiesTitle": "Capabilities demonstrated",
+    "capabilities": [
+      "Human Insight",
+      "Brand Strategy",
+      "Customer Experience",
+      "Growth Innovation",
+      "Narrative Architecture",
+      "Creative Direction"
+    ]
   }
 };
