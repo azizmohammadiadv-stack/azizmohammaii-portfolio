@@ -3127,8 +3127,8 @@ html[dir="rtl"] h2,html[dir="rtl"] .cinema-title,html[dir="rtl"] .section-title{
 html[dir="rtl"] h1,html[dir="rtl"] .hero-title-name,html[dir="rtl"] .hero-title-role,html[dir="rtl"] .world-hero-title{font-weight:900!important}
 html[dir="rtl"] .cinema-eyebrow,html[dir="rtl"] .eyebrow,html[dir="rtl"] .kicker,html[dir="rtl"] .case-cat,html[dir="rtl"] .formation-tag,html[dir="rtl"] .chapter-pill,html[dir="rtl"] .plate-header-row{letter-spacing:0!important;text-transform:none}
 
-.learning-thumb{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:6px;border:1px solid var(--line);margin-bottom:18px;background:var(--site-canvas)}
-.book-thumb{aspect-ratio:16/8.6;object-fit:cover}
+.learning-thumb{width:100%;aspect-ratio:16/9;object-fit:contain;border-radius:6px;border:1px solid var(--line);margin-bottom:18px;background:var(--site-canvas)}
+.book-thumb{aspect-ratio:16/8.6;object-fit:contain}
 
 
 /* TYPOGRAPHY_SCALE_V3
