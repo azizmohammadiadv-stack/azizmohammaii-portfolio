@@ -4698,3 +4698,9 @@ html[lang="fa"] #worldLandingView .native-plate-body .native-block:last-child{ma
  .azki-workstream-illustrated .azki-case-illustration{grid-column:2;}
  .azki-case-illustration img{max-height:340px;}
 }
+
+/* Identity alignment: retain the personal introduction on small screens. */
+@media (max-width: 700px) {
+ #mainView .hero-monograph .hero-motto { display: block !important; font-size: 1rem; line-height: 1.85; margin-block: 1rem; }
+ .hero-title-role { overflow-wrap: normal; }
+}
